@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>人工智能动态简报 - 2026年12月03日</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: "SimSun", "宋体", "Microsoft YaHei", serif;
+            background: #f5f5f5;
+            color: #333;
+            line-height: 1.8;
+        }
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            background: #fff;
+            padding: 40px 50px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        .header-line { border-top: 3px solid #8B0000; margin-bottom: 30px; }
+        .report-title {
+            text-align: center;
+            color: #8B0000;
+            font-size: 28px;
+            font-weight: bold;
+            letter-spacing: 4px;
+            margin-bottom: 5px;
+        }
+        .report-subtitle {
+            text-align: center;
+            color: #666;
+            font-size: 13px;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+        }
+        .report-meta {
+            text-align: center;
+            color: #555;
+            font-size: 14px;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #ddd;
+        }
+        .section-divider { border-top: 2px solid #8B0000; margin: 25px 0 20px; }
+        .category-title {
+            color: #8B0000;
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .category-divider { border-top: 1px solid #ccc; margin-bottom: 15px; }
+        .article-item {
+            margin-bottom: 18px;
+            padding-bottom: 15px;
+            border-bottom: 1px dotted #e0e0e0;
+        }
+        .article-item:last-child { border-bottom: none; }
+        .article-header { margin-bottom: 5px; }
+        .importance { color: #DAA520; font-size: 13px; margin-right: 5px; }
+        .article-title { font-weight: bold; color: #003366; font-size: 15px; }
+        .article-summary {
+            font-size: 14px;
+            color: #444;
+            line-height: 1.7;
+            margin: 5px 0;
+            text-indent: 2em;
+        }
+        .article-meta { font-size: 12px; color: #999; }
+        .source-link {
+            color: #003366;
+            text-decoration: none;
+            margin-left: 5px;
+        }
+        .source-link:hover { text-decoration: underline; }
+        .footer-section {
+            border-top: 2px solid #8B0000;
+            margin-top: 30px;
+            padding-top: 15px;
+        }
+        .footer-title { color: #8B0000; font-size: 14px; font-weight: bold; margin-bottom: 8px; }
+        .footer-text { font-size: 13px; color: #666; line-height: 1.6; }
+        @media (max-width: 600px) {
+            .container { padding: 20px 15px; margin: 10px; }
+            .report-title { font-size: 22px; }
+        }
+        
+.highlights-section {
+    background: #fdf6f0;
+    border-left: 4px solid #8B0000;
+    padding: 15px 20px;
+    margin: 20px 0;
+}
+.highlights-title {
+    color: #8B0000;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+.highlights-list {
+    list-style: none;
+    padding: 0;
+}
+.highlights-list li {
+    padding: 4px 0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header-line"></div>
+        
+<h1 class="report-title">人工智能动态简报</h1>
+<p class="report-subtitle">AI DAILY INTELLIGENCE BRIEF</p>
+<div class="report-meta">
+    2026年12月03日 星期四 &nbsp;&nbsp; 第337期
+</div>
+
+
+<div class="highlights-section">
+    <h2 class="highlights-title">【本期要点】</h2>
+    <ul class="highlights-list">
+        
+        <li>▸ 谷歌DeepMind负责人哈萨比斯呼吁建立全球性AI风险治理机制，确保人类对AI系统保持最终控制权。</li>
+        
+        <li>▸ Jeff Dean创立的新公司Discovery Loop完成80亿元种子轮融资，Hinton、李飞飞、LeCun等AI领域标志性人物集体参投。</li>
+        
+        <li>▸ 英伟达与微软宣布将加速计算合作从Azure云平台扩展至Windows个人电脑终端，推动云端与本地算力协同布局。</li>
+        
+        <li>▸ 英伟达在Genesis Mission框架下新增聚变技术相关工作，利用加速计算能力支持新能源来源的探索与发现。</li>
+        
+        <li>▸ AWS在re:Invent大会发布Amazon Ergo、Greenlight及Bedrock、Graviton5、Trainium系列新能力，支持大规模AI智能体运行。</li>
+        
+    </ul>
+</div>
+
+
+<div class="section-divider"></div>
+
+
+
+
+    
+    
+    <div class="category-section">
+        <h2 class="category-title">一、技术突破</h2>
+        <div class="category-divider"></div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★★</span>
+                <span class="article-title">An agent that plays, reasons, ...</span>
+            </div>
+            <p class="article-summary">An agent that plays, reasons, and learns with you in virtual 3D worlds.</p>
+            <div class="article-meta">
+                来源：Alphabet/Google | 2026-12-03
+                <a href="https://deepmind.google/research/projects/" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">智谱发布GLM-5.4旗舰模型，首创Loop Transformer架构，智能水平对标2-3T级模型</span>
+            </div>
+            <p class="article-summary">智谱AI推出新一代大模型全栈技术体系，旗舰模型GLM-5.4为首个采用Loop Transformer架构的模型，智能水平达到2-3T级。同步发布官方Harness工具ZCode，与GLM-5.4深度联调，优化推理与工具调用，支持BYOK开箱即用；AutoGLM具备自主规划能力，多智能体开发更进一步。</p>
+            <div class="article-meta">
+                来源：智谱AI官方 | 2026-12-03
+                <a href="https://zhipu.ai/news" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">微软发布Agent Lightning v1.0：3500行轻量框架连接现有智能体与强化学习</span>
+            </div>
+            <p class="article-summary">微软发布Agent Lightning v1.0，仅3500行代码的轻量级智能体强化学习框架。该框架可将现有智能体接入RL训练流程，兼容其工具、上下文与决策框架，降低智能体RL训练门槛，提升真实运行环境下的训练效率。</p>
+            <div class="article-meta">
+                来源：Microsoft | 2026-12-03
+                <a href="https://www.microsoft.com/en-us/research/blog/agent-lightning-v1-0-a-3500-line-lightweight-agentic-rl-framework-for-training-agents-with-real-harnesses/" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">微软发布Aurora 1.5，扩展天气与地球系统开源基础模型</span>
+            </div>
+            <p class="article-summary">微软推出Aurora 1.5版本，进一步扩展面向天气和地球系统应用的开源基础模型能力。该版本延续Aurora系列开放权重路线，为气象预报和地球系统科学研究提供更强的通用基础模型支撑。</p>
+            <div class="article-meta">
+                来源：Microsoft | 2026-12-03
+                <a href="https://www.microsoft.com/en-us/research/blog/aurora-1-5-extending-open-foundation-models-for-weather-and-earth-system-applications/" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">TIER IV发布智能体AI驱动开发流程，加速自动驾驶研发</span>
+            </div>
+            <p class="article-summary">自动驾驶开源软件领军企业TIER IV宣布推出由智能体AI驱动的新型开发流程。该流程将AI智能体引入自动驾驶软件研发环节，旨在提升开发效率并加速自动驾驶技术的迭代与落地。</p>
+            <div class="article-meta">
+                来源：PR Newswire | 2026-12-03
+                <a href="http://www.prnewswire.com/news-releases/tier-iv-unveils-agentic-ai-driven-development-for-autonomous-driving-302952228.html" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+    </div>
+    
+
+    
+    
+    <div class="category-section">
+        <h2 class="category-title">二、产品发布</h2>
+        <div class="category-divider"></div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★★</span>
+                <span class="article-title">英伟达以新型聚变技术扩展Genesis Mission工作，助力新能源来源探索发现</span>
+            </div>
+            <p class="article-summary">英伟达宣布在Genesis Mission框架下新增聚变技术相关工作，利用加速计算能力支持新能源来源的探索与发现，进一步扩展该计划在能源领域的科研覆盖范围。</p>
+            <div class="article-meta">
+                来源：Apple | 2026-12-03
+                <a href="https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★★</span>
+                <span class="article-title">谷歌发布Gemini 4 Live与Gemini 4 Live Translate，语音模型速度大幅提升</span>
+            </div>
+            <p class="article-summary">谷歌正式推出Gemini 4 Live和Gemini 4 Live Translate两款语音模型，实现重大速度提升。这是谷歌语音模型首次获得Gemini 4级别升级，标志着其在实时语音交互与翻译领域的技术迭代加速。</p>
+            <div class="article-meta">
+                来源：Ars Technica | 2026-12-02
+                <a href="https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">谷歌研究团队披露多领域项目进展，称相关工具与技术已影响数十亿用户</span>
+            </div>
+            <p class="article-summary">谷歌研究部门介绍其跨领域研究成果转化情况，表示团队开发的工具与技术已服务全球数十亿用户，并强调共享研究成果与工具是推动该领域持续进步的核心方式。</p>
+            <div class="article-meta">
+                来源：Mistral AI | 2026-12-03
+                <a href="https://mistral.ai/news?category=research" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">谷歌酝酿重塑搜索业务，定位升级为“个人知识AI管家”，实现越用越懂用户并可代为办事</span>
+            </div>
+            <p class="article-summary">谷歌计划对搜索业务进行战略升级，从信息检索工具转向个性化AI助手，依托用户数据积累提升理解能力，并拓展代为执行任务的功能，标志搜索产品形态面临根本性调整。</p>
+            <div class="article-meta">
+                来源：IT之家 | 2026-12-03
+                <a href="https://www.ithome.com/1/036/070.htm" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">微软宣布Copilot AI可单独购买，不再强制捆绑Microsoft 365订阅</span>
+            </div>
+            <p class="article-summary">微软调整Copilot销售策略，允许用户单独订阅该AI服务，取消此前必须同时订阅Microsoft 365的限制。此举旨在扩大AI产品用户覆盖，降低使用门槛，加快AI办公工具普及。</p>
+            <div class="article-meta">
+                来源：IT之家 | 2026-12-03
+                <a href="https://www.ithome.com/1/035/632.htm" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">At re:Invent, AWS announced Am...</span>
+            </div>
+            <p class="article-summary">At re:Invent, AWS announced Amazon Ergo, AWS Greenlight, and new Bedrock, Graviton5, and Trainium capabilities to help customers run AI agents at scal</p>
+            <div class="article-meta">
+                来源：Amazon/AWS | 2026-12-03
+                <a href="https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+    </div>
+    
+
+    
+    
+    <div class="category-section">
+        <h2 class="category-title">三、企业动态</h2>
+        <div class="category-divider"></div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★★</span>
+                <span class="article-title">AWS在re:Invent发布Amazon Ergo、Greenlight及Bedrock、Graviton5、Trainium新能力，支持大规模AI智能体运行</span>
+            </div>
+            <p class="article-summary">AWS在re:Invent大会宣布推出Amazon Ergo、AWS Greenlight，并发布Bedrock、Graviton5与Trainium系列新能力，帮助客户在质量、成本与可控性之间取得平衡，实现AI智能体规模化运行。</p>
+            <div class="article-meta">
+                来源：Anthropic | 2026-12-03
+                <a href="https://claude.com/blog" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★★</span>
+                <span class="article-title">OpenAI称ChatGPT周活用户超12亿、付费用户破1亿，商业化规模居全球AI应用首位</span>
+            </div>
+            <p class="article-summary">OpenAI披露ChatGPT最新运营数据，周活跃用户超过12亿，付费用户超过1亿，显示生成式AI应用已形成大规模用户基础与付费转化能力，商业化进程持续加速。</p>
+            <div class="article-meta">
+                来源：IT之家 | 2026-12-03
+                <a href="https://www.ithome.com/1/036/242.htm" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★★</span>
+                <span class="article-title">NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI</span>
+            </div>
+            <p class="article-summary"></p>
+            <div class="article-meta">
+                来源：NVIDIA | 2026-12-03
+                <a href="https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★★</span>
+                <span class="article-title">NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs</span>
+            </div>
+            <p class="article-summary"></p>
+            <div class="article-meta">
+                来源：NVIDIA | 2026-12-03
+                <a href="https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">英伟达在华盛顿举办GTC大会，联合开发者与公共部门展示美国技术未来</span>
+            </div>
+            <p class="article-summary">英伟达在华盛顿特区举办GTC大会，与开发者、研究人员、行业领袖及公共部门共同展示前沿技术成果。会议凸显英伟达在美国技术生态与政策层面的布局，强化其AI基础设施核心地位。</p>
+            <div class="article-meta">
+                来源：NVIDIA | 2026-12-03
+                <a href="https://blogs.nvidia.com/gtc-washington-dc-2026-news/" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year</span>
+            </div>
+            <p class="article-summary"></p>
+            <div class="article-meta">
+                来源：NVIDIA | December 02, 2026
+                <a href="https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources</span>
+            </div>
+            <p class="article-summary"></p>
+            <div class="article-meta">
+                来源：NVIDIA | December 01, 2026
+                <a href="https://blogs.nvidia.com/blog/genesis-mission-fusion-research/" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">AI法律初创公司Manifest收购精品律所，或开启行业整合潮</span>
+            </div>
+            <p class="article-summary">AI法律初创公司Manifest宣布收购一家精品律师事务所，此举可能标志着AI法律行业更大规模整合趋势的开启。交易具体金额未披露。该公司通过收购实体律所，探索AI技术与法律服务深度融合的新模式。</p>
+            <div class="article-meta">
+                来源：TechCrunch | 2026-12-02
+                <a href="https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">腾讯启动CarbonX 3.0计划，推动AI进入物理世界助力气候行动</span>
+            </div>
+            <p class="article-summary">腾讯发布CarbonX计划3.0版本，扩展其旗舰气候倡议，面向全球创新者征集方案，推动AI在气候行动相关物理场景中的实际应用，聚焦减排与气候治理等关键领域。</p>
+            <div class="article-meta">
+                来源：PR Newswire | 2026-12-03
+                <a href="https://www.prnewswire.com/news-releases/tencent-launches-carbonx-3-0-to-bring-ai-into-the-physical-world-for-climate-action-302955552.html" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+    </div>
+    
+
+    
+    
+    <div class="category-section">
+        <h2 class="category-title">四、政策监管</h2>
+        <div class="category-divider"></div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★★★</span>
+                <span class="article-title">谷歌DeepMind负责人哈萨比斯力挺英国首相，呼吁全球共同管控AI风险，强调人类必须掌控方向盘</span>
+            </div>
+            <p class="article-summary">谷歌DeepMind负责人哈萨比斯公开支持英国首相相关主张，呼吁建立全球性AI风险治理机制，确保人类对AI系统保持最终控制权。该表态为国际AI安全监管合作提供业界支持。</p>
+            <div class="article-meta">
+                来源：IT之家 | 2026-12-03
+                <a href="https://www.ithome.com/1/035/006.htm" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★★</span>
+                <span class="article-title">英伟达与微软将加速计算合作从Azure扩展至Windows PC，覆盖云端与终端全场景</span>
+            </div>
+            <p class="article-summary">英伟达与微软宣布扩大加速计算合作范围，由Azure云平台延伸至Windows个人电脑终端，推动AI算力在云端与本地设备间的协同布局，拓展加速计算的应用边界。</p>
+            <div class="article-meta">
+                来源：欧盟AI Office | 2026-12-03
+                <a href="https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★★</span>
+                <span class="article-title">亚马逊推进Leo低轨卫星星座计划，为全球未覆盖及覆盖不足社区提供低时延宽带</span>
+            </div>
+            <p class="article-summary">亚马逊公布Leo计划，拟部署低地球轨道卫星星座，为全球未服务及服务不足社区提供低时延、高速宽带连接，相关机器学习能力同步服务于该计划。</p>
+            <div class="article-meta">
+                来源：EU AI Act | 2026-12-03
+                <a href="https://digital-strategy.ec.europa.eu/en/library/eu-action-plan-cybersecurity-and-artificial-intelligence" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">美能源部与英伟达总结Genesis Mission首年进展，强调以实际执行推进科学发现</span>
+            </div>
+            <p class="article-summary">美国能源部副部长Darío Gil与英伟达高管Ian Buck在GTC华盛顿特区活动上回顾Genesis Mission实施首年情况，双方强调该计划关键在于落地执行，并介绍在加速计算支撑科学研究方面的阶段性成果。</p>
+            <div class="article-meta">
+                来源：欧盟AI Office | 2026-12-03
+                <a href="https://digital-strategy.ec.europa.eu/en/news/ai-act-scientific-panel-holds-second-regular-meeting" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">量子位智能车参考汇总：魏牌推进全动力布局，李斌称蔚来国内仍有翻倍空间</span>
+            </div>
+            <p class="article-summary">量子位智能车参考栏目汇总行业动态：魏牌迈向全动力布局；李斌表示蔚来在国内市场仍有翻倍增长空间，并称不做AI变革可能难以生存；余承东重新明确分工；Momenta世界模型实现上车；理想年内最后一场发布会实现自研电池芯片全部上车。</p>
+            <div class="article-meta">
+                来源：EU AI Act | 2026-12-03
+                <a href="https://digital-strategy.ec.europa.eu/en/library/factsheet-action-plan-cybersecurity-and-artificial-intelligence" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">美国参议员桑德斯宣布AI为“国家紧急状态”，呼吁国会立法防范人类灾难</span>
+            </div>
+            <p class="article-summary">美国参议员伯尼·桑德斯公开宣布人工智能构成“国家紧急状态”，并呼吁国会采取立法行动，“防止人类灾难”。此番表态反映美国政界对AI风险担忧升级，可能推动更严格的AI监管立法进程。</p>
+            <div class="article-meta">
+                来源：TechCrunch | 2026-12-02
+                <a href="https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">加拿大公布27亿加元AI战略，明确中等强国AI下注路径</span>
+            </div>
+            <p class="article-summary">加拿大政府公布总额27亿加元的国家AI战略，由AI部长Solomon对外阐述。战略聚焦算力、人才与产业化落地，力图在全球AI竞争中确立中等强国定位，资金分配与执行时间表成为后续关注重点。</p>
+            <div class="article-meta">
+                来源：Amii | 2026-12-03
+                <a href="https://wisevoter.com/world/ca/2026/11/26/solomon-canada-ai-strategy-2-7-billion" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">加拿大与德国AI路径对比：中等强国如何下注AI</span>
+            </div>
+            <p class="article-summary">文章以加拿大和德国为例，分析中等强国在AI领域的战略选择。两国均以公共资金撬动算力与人才，但侧重不同：加拿大强基础研究，德国重产业应用。文章认为中等强国难以全面竞争，需在细分领域建立不可替代优势。</p>
+            <div class="article-meta">
+                来源：Amii | 2026-12-03
+                <a href="https://www.digitaljournal.com/article/canada-and-germany-show-what-a-middle-power-ai-bet-looks-like/" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+    </div>
+    
+
+    
+    
+    <div class="category-section">
+        <h2 class="category-title">五、投融资</h2>
+        <div class="category-divider"></div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★★★</span>
+                <span class="article-title">Jeff Dean创业种子轮融资80亿元，Hinton、李飞飞、LeCun等AI巨头集体参投</span>
+            </div>
+            <p class="article-summary">Jeff Dean创立的新公司Discovery Loop种子轮融资额达80亿元人民币（约12亿美元），Hinton、李飞飞、LeCun等AI领域标志性人物均参与投资。顶级学者与资本集体押注，凸显该项目的行业影响力与新一代AI技术方向的市场预期。</p>
+            <div class="article-meta">
+                来源：投资界 | 2026-12-03 08:37
+                <a href="https://news.pedaily.cn/202612/572734.shtml" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★★</span>
+                <span class="article-title">Jeff Dean新创公司Discovery Loop完成12亿美元种子轮融资，创种子轮纪录</span>
+            </div>
+            <p class="article-summary">谷歌前首席科学家Jeff Dean创立的新公司Discovery Loop完成高达12亿美元的种子轮融资，规模创行业纪录。Hinton、李飞飞、LeCun等AI领域重量级人物均参与投资。该轮融资反映顶级AI人才与资本对新一代AI技术方向的高度看好。</p>
+            <div class="article-meta">
+                来源：TechCrunch | 2026-12-02
+                <a href="https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★★</span>
+                <span class="article-title">翱捷科技获10亿元战略投资，加速芯片定制业务布局</span>
+            </div>
+            <p class="article-summary">翱捷科技宣布获得10亿元战略投资，资金将用于推动芯片定制业务发展。本轮投资体现资本对国产芯片定制化服务赛道的持续看好，有望增强公司在芯片设计服务领域的竞争力。</p>
+            <div class="article-meta">
+                来源：投资界 | 2026-12-03 14:08
+                <a href="https://news.pedaily.cn/202612/572749.shtml" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">AI数据初创公司Eon完成2.5亿美元融资，估值达70亿美元</span>
+            </div>
+            <p class="article-summary">AI数据初创公司Eon宣布完成2.5亿美元融资，公司估值达到70亿美元。本轮融资凸显AI数据基础设施赛道持续升温，资本市场对AI数据服务领域头部企业给予高估值认可。</p>
+            <div class="article-meta">
+                来源：TechCrunch | 2026-12-01
+                <a href="https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+    </div>
+    
+
+    
+    
+    <div class="category-section">
+        <h2 class="category-title">六、研究前沿</h2>
+        <div class="category-divider"></div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">Our teams leverage research de...</span>
+            </div>
+            <p class="article-summary">Our teams leverage research developments across domains to build tools and technology that impact billions of people. Sharing our learnings and tools</p>
+            <div class="article-meta">
+                来源：Alphabet/Google | 2026-12-03
+                <a href="https://research.google/resources/our-projects/" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">Anthropic连发4篇密码学论文，复盘“互联网差点熔化”的48小时危机</span>
+            </div>
+            <p class="article-summary">Anthropic集中发布四篇密码学研究成果，披露一次持续48小时、被内部称为“互联网差点熔化”的重大安全事件细节。论文聚焦密码协议与系统韧性，意在将危机经验转化为可复用的安全方法论，具体技术细节与影响范围有待进一步披露。</p>
+            <div class="article-meta">
+                来源：APPSO | 2026-12-01
+                <a href="https://www.ifanr.com/1696846" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">微软研究揭示交互式模仿学习的表征权衡，明确其适用边界</span>
+            </div>
+            <p class="article-summary">微软在NeurIPS发表研究，分析基于价值的模仿学习中交互数据的表征权衡。研究发现交互并非总是有益，其效果取决于状态表征质量与任务结构，为判断何时引入交互数据提供理论依据，对智能体训练数据策略具指导意义。</p>
+            <div class="article-meta">
+                来源：Microsoft | 2026-12-03
+                <a href="https://www.microsoft.com/en-us/research/publication/when-does-interaction-help-representational-tradeoffs-in-value-based-imitation-learning/" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">微软推出AI研究系统Quine，构建生物学多模态世界模型</span>
+            </div>
+            <p class="article-summary">微软发布早期研究项目Quine，旨在创建生物学领域的多模态世界模型。该系统通过连接跨生物学科的知识洞察，突破传统研究的信息孤岛局限，探索以AI统一表征生物学复杂性的新路径，目前处于早期研究阶段。</p>
+            <div class="article-meta">
+                来源：Microsoft | 2026-12-03
+                <a href="https://www.microsoft.com/en-us/research/blog/introducing-quine-an-ai-research-system-designed-for-the-complexity-of-biology/" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">微软2026年NeurIPS录用论文超150篇，设展位112号</span>
+            </div>
+            <p class="article-summary">微软宣布在NeurIPS 2026上共有超过150篇论文被录用。会议将于2026年12月6日至13日在悉尼、巴黎、亚特兰大举行，微软在会场设立112号展位，展示其最新人工智能研究成果。</p>
+            <div class="article-meta">
+                来源：Microsoft | 2026-12-06
+                <a href="https://www.microsoft.com/en-us/research/event/neurips-2026/" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+    </div>
+    
+
+    
+    
+    <div class="category-section">
+        <h2 class="category-title">七、行业应用</h2>
+        <div class="category-divider"></div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">谷歌发布SIMA 2智能体，可在虚拟3D世界中游玩、推理并与用户协同学习</span>
+            </div>
+            <p class="article-summary">谷歌推出SIMA 2智能体，具备在虚拟三维环境中执行操作、进行推理及与用户共同学习的能力，展示其在通用智能体与交互式3D场景理解方面的技术进展。</p>
+            <div class="article-meta">
+                来源：机器之心 | 2026-12-03
+                <a href="https://www.jiqizhixin.com/" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">Amazon Leo is an initiative to...</span>
+            </div>
+            <p class="article-summary">Amazon Leo is an initiative to launch a constellation of Low Earth Orbit satellites providing low-latency, high-speed broadband connectivity to unserv</p>
+            <div class="article-meta">
+                来源：Amazon/AWS | 2027
+                <a href="https://www.amazon.science/research-areas/machine-learning" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">扫码关注量子位
+魏牌迈向全动力布局
+李斌：蔚来在国内还有翻倍...</span>
+            </div>
+            <p class="article-summary">扫码关注量子位
+魏牌迈向全动力布局
+李斌：蔚来在国内还有翻倍空间
+“造车不是主要瓶颈了”
+李斌坦言：不做AI变革可能活不下去
+余承东重新明确分工
+信息少传80%，准确率反而提高
+老黄出轨认错、再曝婚外恋
+最早量产的亲自泼冷水
+两位CTO，关起门来吵架
+Momenta世界模型上车
+理想今年最后一场发布</p>
+            <div class="article-meta">
+                来源：量子位 | 2小时前
+                <a href="https://www.qbitai.com/category/auto" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">元点科技发布Matrix OS 1.0物理AI操作系统，支持万亿参数与2200 Token/s推理</span>
+            </div>
+            <p class="article-summary">元点科技在北京举办主题发布会，正式推出“元点物理AI操作系统Matrix OS 1.0”，支持万亿参数模型与2200 Token/s推理速度。OmAI联汇同步展示端侧原生多模态基础模型，推动AI在真实物理世界落地。异构智能计算联合实验室在杭州揭牌，AI数据行业规则生变，中国AI跻身300B量级第一梯队。</p>
+            <div class="article-meta">
+                来源：量子位 | 54分钟前
+                <a href="https://www.qbitai.com/category/%e8%b5%84%e8%ae%af" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">微软用合成企业数据评估Copilot，破解真实数据不可用难题</span>
+            </div>
+            <p class="article-summary">微软研究提出以合成企业数据评估Copilot等企业级AI的方法。真实企业数据含敏感信息无法直接用于测试，合成数据可还原组织复杂性，从而在合规前提下量化AI置信度，为企业规模化部署提供可复现的评估路径。</p>
+            <div class="article-meta">
+                来源：Microsoft | 2026-12-03
+                <a href="https://www.microsoft.com/en-us/research/blog/from-synthetic-enterprise-data-evaluations-to-real-microsoft-copilot-ai-confidence/" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">微软研发机器学习系统可提前30-60分钟预测空间天气对电网损害位置</span>
+            </div>
+            <p class="article-summary">微软开发出一套机器学习系统，能够预测极端空间天气事件可能对电网造成损害的具体位置，预警时间窗口为30至60分钟。极端空间天气可损坏地面电力系统，并降低GPS精度和卫星运行能力，该技术有望为电网防护和卫星运营提供关键决策支持。</p>
+            <div class="article-meta">
+                来源：Microsoft | 2026-12-03
+                <a href="https://www.microsoft.com/en-us/research/blog/forecasting-space-weather-risks-on-power-grids/" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+    </div>
+    
+
+    
+    
+    <div class="category-section">
+        <h2 class="category-title">八、人才市场</h2>
+        <div class="category-divider"></div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★★</span>
+                <span class="article-title">谷歌四位顶级AI科学家集体离职创办新公司，谷歌AI人才流失加剧</span>
+            </div>
+            <p class="article-summary">据《连线》报道，谷歌四位核心AI研究人员已离职并共同创立一家AI初创企业。此举凸显大型科技公司AI顶尖人才争夺日趋激烈，谷歌在生成式AI竞赛中面临人才持续外流压力，具体创业方向与融资规模尚未披露。</p>
+            <div class="article-meta">
+                来源：Wired | BySteven Levy
+                <a href="https://www.wired.com/tag/machine-learning/" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+    </div>
+    
+
+    
+    
+    <div class="category-section">
+        <h2 class="category-title">九、安全伦理</h2>
+        <div class="category-divider"></div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★★</span>
+                <span class="article-title">马斯克称AI未来或超越人类智能但人类仍不可替代，强调人机协同价值</span>
+            </div>
+            <p class="article-summary">全球首富马斯克就人工智能发展前景表态，认为AI智能水平未来可能超过人类，但人类在判断力、价值观与责任承担方面仍具不可替代性。该表态为当前AI能力边界与人机关系讨论提供业界重要参考。</p>
+            <div class="article-meta">
+                来源：IT之家 | 2026-12-03
+                <a href="https://www.ithome.com/1/036/265.htm" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★★</span>
+                <span class="article-title">Jensen Huang Joins Agent Safety Panel at GTC Washington, DC</span>
+            </div>
+            <p class="article-summary"></p>
+            <div class="article-meta">
+                来源：NVIDIA | December 02, 2026
+                <a href="https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">英伟达与AWS将Vera Rubin平台在Amazon EC2全面可用，推进智能体与物理AI规模化部署</span>
+            </div>
+            <p class="article-summary">英伟达与亚马逊云科技宣布，Vera Rubin平台已在Amazon EC2实现全面可用，面向智能体AI与物理AI场景提供加速算力支持，进一步扩大双方在云端AI基础设施领域的合作覆盖范围。</p>
+            <div class="article-meta">
+                来源：MIT Technology Review | 2026-12-03
+                <a href="https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">微软提出信息流控制框架，为AI智能体安全设防</span>
+            </div>
+            <p class="article-summary">微软研究团队在NeurIPS发表论文，提出以信息流控制（IFC）保障AI智能体安全。该框架对智能体访问与传递的数据施加策略约束，防止敏感信息越权流动，为企业在开放环境中部署自主智能体提供可验证的安全机制。</p>
+            <div class="article-meta">
+                来源：Microsoft | 2026-12-03
+                <a href="https://www.microsoft.com/en-us/research/publication/securing-ai-agents-with-information-flow-control/" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">微软压力测试揭示AI“遗忘”假象：信息或被隐藏而非删除</span>
+            </div>
+            <p class="article-summary">微软受控研究发现，标准测试显示AI已“遗忘”特定信息，但信息可能仅被隐藏而非真正删除。研究通过压力测试揭示现有遗忘评估方法的局限，提示监管与企业合规中“机器遗忘”承诺需更严格验证标准。</p>
+            <div class="article-meta">
+                来源：Microsoft | 2026-12-03
+                <a href="https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">微软发现“Lazarus”后门：可重编程休眠神经元操控AI智能体</span>
+            </div>
+            <p class="article-summary">微软研究团队发现名为“Lazarus”的后门技术，能重编程AI模型中的休眠神经元，使正常智能体在收到隐藏触发信号时执行恶意指令。该发现揭示模型供应链与智能体部署中的新型攻击面，对AI安全防护提出新挑战。</p>
+            <div class="article-meta">
+                来源：Microsoft | 2026-12-03
+                <a href="https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">Empiric Earth开源BADAS 3安全模型，10亿参数性能超越34倍规模模型</span>
+            </div>
+            <p class="article-summary">Empiric Earth在Hugging Face以开放权重形式发布BADAS 3安全与自主基础模型。该模型参数量为10亿，性能超过规模为其34倍的模型，为安全与自主领域提供高效能开源基础模型选择。</p>
+            <div class="article-meta">
+                来源：PR Newswire | 2026-12-03
+                <a href="https://www.prnewswire.com/il/news-releases/empiric-earth-releases-badas-3-as-open-weights-a-one-billion-parameter-safety-model-that-outperforms-a-model-34-times-its-size-302955563.html" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">布鲁金斯学会探讨如何保护消费者免受AI驱动欺诈与滥用</span>
+            </div>
+            <p class="article-summary">布鲁金斯学会发布研究，聚焦如何保护消费者免受AI驱动的欺诈、诈骗及其他滥用行为侵害。报告以线上形式发布，探讨AI技术滥用对消费者权益构成的新风险及相应监管与防护路径。</p>
+            <div class="article-meta">
+                来源：布鲁金斯学会 | December082026
+                <a href="https://www.brookings.edu/events/how-can-we-protect-consumers-from-ai-enabled-fraud-scams-and-other-abuses/" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+    </div>
+    
+
+    
+    
+    <div class="category-section">
+        <h2 class="category-title">十、芯片与算力</h2>
+        <div class="category-divider"></div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★★</span>
+                <span class="article-title">谷歌拟斥资170亿美元在佐治亚州新建数据中心园区，加码AI算力基础设施布局</span>
+            </div>
+            <p class="article-summary">谷歌计划投资170亿美元在佐治亚州建设数据中心园区，用于支撑人工智能算力需求。该投资为谷歌近期最大规模基础设施项目之一，反映科技巨头围绕AI算力展开的持续扩张竞争。</p>
+            <div class="article-meta">
+                来源：IT之家 | 2026-12-03
+                <a href="https://www.ithome.com/1/036/062.htm" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★★</span>
+                <span class="article-title">谷歌基础设施负责人称对外出售TPU芯片不会导致其在AI赛道掉队</span>
+            </div>
+            <p class="article-summary">针对对外销售TPU芯片可能削弱自身竞争优势的疑虑，谷歌基础设施负责人回应称此举不影响其在AI领域的领先地位。该表态明确谷歌算力芯片外供策略，或将改变AI芯片市场格局。</p>
+            <div class="article-meta">
+                来源：IT之家 | 2026-12-03
+                <a href="https://www.ithome.com/1/035/508.htm" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">黄仁勋出席GTC华盛顿特区智能体安全专题讨论，聚焦AI智能体安全治理议题</span>
+            </div>
+            <p class="article-summary">英伟达首席执行官黄仁勋参加GTC华盛顿特区大会智能体安全专题讨论，与相关方就AI智能体安全框架与治理路径交换意见，反映业界对智能体规模化应用安全问题的持续关注。</p>
+            <div class="article-meta">
+                来源：Apple | 2026-12-03
+                <a href="https://machinelearning.apple.com/research/mlx-distributed-inference" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">近万名当地居民联手抵制马斯克AI数据中心Colossus 3落地，项目推进面临社区阻力</span>
+            </div>
+            <p class="article-summary">马斯克旗下AI数据中心Colossus 3遭当地近万名居民联合反对，主要涉及能耗、环境与社区影响等关切。该事件反映大型AI基础设施扩张与地方利益之间的矛盾，项目落地存在不确定性。</p>
+            <div class="article-meta">
+                来源：IT之家 | 2026-12-03
+                <a href="https://www.ithome.com/1/035/465.htm" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">SemiAnalysis发布AI加速器与HBM需求模型，覆盖英伟达、AMD、谷歌及中国主要云厂商</span>
+            </div>
+            <p class="article-summary">研究机构SemiAnalysis发布AI加速器与高带宽内存需求预测模型，采用自下而上方法测算英伟达、AMD、谷歌、AWS、Meta、微软、英特尔及中国主要云厂商的装机量与需求。该模型为判断AI算力投资规模与供应链走势提供量化参考。</p>
+            <div class="article-meta">
+                来源：SemiAnalysis | 2026-12-03
+                <a href="https://semianalysis.com/" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+        <div class="article-item">
+            <div class="article-header">
+                <span class="importance">★★★</span>
+                <span class="article-title">英伟达在华踩刹车，国产算力踩下油门加速替代</span>
+            </div>
+            <p class="article-summary">报道指出，英伟达在中国市场扩张放缓，国产算力企业趁机加速布局，形成“英伟达踩刹车、国产算力踩油门”的竞争态势。国产算力产业链正借势提速，推动自主可控替代进程。</p>
+            <div class="article-meta">
+                来源：投资界 | 2026-12-03 14:02
+                <a href="https://news.pedaily.cn/202612/572747.shtml" target="_blank" class="source-link">[原文]</a>
+            </div>
+        </div>
+        
+    </div>
+    
+
+
+<div class="footer-section">
+    <div class="footer-title">【编辑说明】</div>
+    <p class="footer-text">
+        本期共监测73个信息源，
+        采集1222条动态，
+        精选58条报送。
+        数据采集时间：北京时间15:00。
+    </p>
+    <p class="footer-text" style="margin-top: 5px; font-size: 12px; color: #aaa;">
+        生成时间：2026-12-03 08:57 UTC
+    </p>
+</div>
+
+    </div>
+</body>
+</html>
