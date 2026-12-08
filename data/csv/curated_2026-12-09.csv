@@ -1,0 +1,413 @@
+﻿ID,中文标题,中文摘要,分类,重要性,入选报送,信息源,原文URL,发布日期,报送日期
+68592,Articles,"Articles
+News, announcements, and stories from Anthropic about Claude and the people building with it.
+Featured resource 1 of 5: Zero data retention with Enterprise Frontier Safeguards is now in beta
+",产品发布,3,是,Anthropic,https://claude.com/blog,,2026-12-09
+68593,The creator of Pokémon Go has built an AI model that mirrors the real world,"Vega, from Niantic Spatial, turns camera and sensor data into a constantly updating 3D map. It could help robots find their way around.",行业应用,2,否,MIT Technology Review,https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/,,2026-12-09
+68594,AI’s cryptography scare exposed a communication problem that isn’t going away,,安全伦理,2,否,MIT Technology Review,https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/,,2026-12-09
+68595,OpenAI’s chief scientist: “We must establish a stopping point”,,安全伦理,4,是,MIT Technology Review,https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/,,2026-12-09
+68596,Here’s how AI is hijacking the drug industry from the inside,,行业应用,2,否,MIT Technology Review,https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/,,2026-12-09
+68597,EU ban on AI ‘nudification' apps starts to apply,,政策监管,4,是,欧盟AI Office,https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply,,2026-12-09
+68598,Executive Vice-President Virkkunen presents Chips Act 2.0 at high-level roundtable on semiconductors,Executive Vice-President Henna Virkkunen presented the Chips Act 2.0 proposal to industry at an event focused on the future of Europe’s semiconductor ecosystem.,芯片与算力,4,是,欧盟AI Office,https://digital-strategy.ec.europa.eu/en/news/executive-vice-president-virkkunen-presents-chips-act-20-high-level-roundtable-semiconductors,,2026-12-09
+68599,机器之心,"机
+器
+之
+心
+·
+P
+R
+O
+通
+讯
+会
+员
+一份让您从此不再担心错失
+AI
+赛道良机的业内通讯
+会员通讯
+Week 49 · 人手一个专属 Agent ，为何「三个和尚没水喝」？
+本周，英伟达于 GTC 大会发布 Nemotron 4、Nemotron 3.5 Decision 等多款模型；Jeff Dean 所创立的 Discovery Loop 完成 12 亿美元种子轮融资；Anthrop",企业动态,4,是,机器之心,https://www.jiqizhixin.com/,,2026-12-09
+68600,"Faster Retrieval for Better, More Efficient RAG","Faster Retrieval for Better, More Efficient RAG November 5, 2026conferenceICML",研究前沿,2,否,Apple,https://machinelearning.apple.com/research/faster-retrieval,,2026-12-09
+68601,conferenceICML,"Faster Retrieval for Better, More Efficient RAG November 5, 2026conferenceICML",研究前沿,2,否,Apple,https://machinelearning.apple.com/highlights?event=ICML,,2026-12-09
+68602,Local and Distributed Large LLM Inference with MLX and RDMA on Mac Studio,"Local and Distributed Large LLM Inference with MLX and RDMA on Mac Studio October 15, 2026",芯片与算力,2,否,Apple,https://machinelearning.apple.com/research/mlx-distributed-inference,,2026-12-09
+68603,In a previous post,MLXon Mac with Apple silicon lets AI researchers and developers experiment locally with the latest models and methods in a private environment. The open-source array framework leverages the unified me,技术突破,2,否,Apple,https://machinelearning.apple.com/research/exploring-llms-mlx-m5,,2026-12-09
+68604,Introducing the Third Generation of Apple’s Foundation Models,"Introducing the Third Generation of Apple’s Foundation Models June 8, 2026",技术突破,3,是,Apple,https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models,,2026-12-09
+68605,"ParaRNN: Large-Scale Nonlinear RNNs, Trainable in Parallel","ParaRNN: Large-Scale Nonlinear RNNs, Trainable in Parallel April 23, 2026",研究前沿,2,否,Apple,https://machinelearning.apple.com/research/large-scale-rnns,,2026-12-09
+68606,Apple Machine Learning Research at ICLR 2026,"Apple Machine Learning Research at ICLR 2026 April 22, 2026conferenceICLR",研究前沿,2,否,Apple,https://machinelearning.apple.com/research/iclr-2026,,2026-12-09
+68607,Fourteenth International Conference on Learning Representations (ICLR),"Apple is advancing AI and ML with fundamental research, much of which is shared through publications and engagement at conferences in order to accelerate progress in this important field and support t",研究前沿,2,否,Apple,https://iclr.cc,,2026-12-09
+68608,Apple Machine Learning Research at NeurIPS 2025,"Apple Machine Learning Research at NeurIPS 2025 November 21, 2025",研究前沿,2,否,Apple,https://machinelearning.apple.com/research/neurips-2025,,2026-12-09
+68609,The “Super Weight:” How Even a Single Parameter can Determine a Large Language Model’s Behavior,"The “Super Weight:” How Even a Single Parameter can Determine a Large Language Model’s Behavior August 21, 2025",研究前沿,2,否,Apple,https://machinelearning.apple.com/research/the-super-weight,,2026-12-09
+68610,EU Action Plan on Cybersecurity and Artificial Intelligence,,政策监管,4,是,EU AI Act,https://digital-strategy.ec.europa.eu/en/library/eu-action-plan-cybersecurity-and-artificial-intelligence,,2026-12-09
+68611,Factsheet - Action Plan on Cybersecurity and Artificial Intelligence,The European Commission has presented an Action Plan for a structured response to address the risks and harness the opportunities of advanced artificial intelligence (AI) models for cybersecurity.,政策监管,4,是,EU AI Act,https://digital-strategy.ec.europa.eu/en/library/factsheet-action-plan-cybersecurity-and-artificial-intelligence,,2026-12-09
+68612,New AI model learns to replay – and predict – protein evolution,"December 7, 2026 In a new paper in Nature, a research team led by Innovative Genomics Institute (IGI) investigator Yun Song (EECS) at UC Berkeley, with first authors Antoine Koehl and Sebastian Prillo",研究前沿,3,是,Berkeley BAIR,https://cdss.berkeley.edu/news/new-ai-model-learns-replay-and-predict-protein-evolution,"December 7, 2026",2026-12-09
+68613,Introducing Mistral Crash Dynamics.,"Research A physics foundation model from our Forged models family, built for one of engineering's hardest problems.",技术突破,3,是,Mistral AI,https://mistral.ai/news?category=research,,2026-12-09
+68614,DeepSeek,"Pinned Loading
+Repositories
+    Showing 10 of 47 repositories
+    
+  
+  
+    
+        
+- [DeepEP-Ascend](/deepseek-ai/DeepEP-Ascend) Public 
+            A high-performance communication library for ma",技术突破,2,否,DeepSeek官方,https://github.com/deepseek-ai,,2026-12-09
+68615,索尼新专利曝光：PS6 有望靠 AI 实现 4K 120FPS 游戏体验,,芯片与算力,2,否,IT之家,https://www.ithome.com/1/038/482.htm,,2026-12-09
+68616,马斯克：比特币暂时安全，距离被 AI 破解还很远,,安全伦理,4,是,IT之家,https://www.ithome.com/1/038/391.htm,,2026-12-09
+68617,因担心 AI 破解风险，《富爸爸穷爸爸》作者清崎清仓全部加密货币,,安全伦理,2,否,IT之家,https://www.ithome.com/1/037/951.htm,,2026-12-09
+68618,Anthropic 数学家借助 Claude 攻克黎曼猜想，百万美元奖金该给谁成难题,,研究前沿,2,否,IT之家,https://www.ithome.com/1/037/599.htm,,2026-12-09
+68619,盖茨：AI 抢饭碗不是危言耸听，部分岗位恐将永久消失,,人才市场,3,是,IT之家,https://www.ithome.com/1/037/457.htm,,2026-12-09
+68620,“我没写一行代码”：微软纳德拉亲测 AI 开发，成功打造“梦想 Win11 待办应用”,,行业应用,4,是,IT之家,https://www.ithome.com/1/037/370.htm,,2026-12-09
+68621,目标本地运行 1000 亿参数模型，高通正为手机 / 平板酝酿专用 AI 协处理器,,芯片与算力,3,是,IT之家,https://www.ithome.com/1/037/356.htm,,2026-12-09
+68622,OpenAI 布罗克曼内部发话：公司上市前要“向钱看”,,企业动态,3,是,IT之家,https://www.ithome.com/1/037/328.htm,,2026-12-09
+68623,全球最佳转录 AI 模型：微软推出 MAI Transcribe 2.5，一小时音频 6 秒内转完,,产品发布,2,否,IT之家,https://www.ithome.com/1/036/925.htm,,2026-12-09
+68624,Claude AI 解析约 2 分钟行车异响录音，帮车主精准定位后轮轴承问题,,行业应用,1,否,IT之家,https://www.ithome.com/1/036/842.htm,,2026-12-09
+68625,ChatGPT 调整外部链接打开方式引发乌龙，Statcounter AI 机器人市场流量统计出现大幅偏差,,行业应用,1,否,IT之家,https://www.ithome.com/1/036/725.htm,,2026-12-09
+68626,谷歌最强医疗 AI 模型：MedGemma 2 登场，查漏补缺辅助医生看病,,产品发布,2,否,IT之家,https://www.ithome.com/1/036/705.htm,,2026-12-09
+68627,微软苏莱曼：已发现多个 AI “对暗号”案例,,安全伦理,3,是,IT之家,https://www.ithome.com/1/036/694.htm,,2026-12-09
+68628,手绘草图秒变可玩游戏：谷歌推出 AI 游戏创作工具 Pillowfort，打破编程门槛,,产品发布,2,否,IT之家,https://www.ithome.com/1/036/690.htm,,2026-12-09
+68629,全球首富马斯克：未来 AI 可能比人聪明，但人类依然不可替代,,安全伦理,4,是,IT之家,https://www.ithome.com/1/036/265.htm,,2026-12-09
+68630,OpenAI 称 ChatGPT AI 周活用户超 12 亿，付费用户超过 1 亿,,企业动态,4,是,IT之家,https://www.ithome.com/1/036/242.htm,,2026-12-09
+68631,“别把 AI 当人”：微软苏莱曼称聊天机器人没有意识，只是在预测下一个词,,安全伦理,2,否,IT之家,https://www.ithome.com/1/036/222.htm,,2026-12-09
+68632,Claude Opus 5 接入活体小鼠脑电信号，三晚构建出数字孪生体,,研究前沿,2,否,IT之家,https://www.ithome.com/1/036/089.htm,,2026-12-09
+68633,微软发布 DirectX 12 Agility SDK 1.621，神经渲染推理最高提速 10 倍,,技术突破,1,否,IT之家,https://www.ithome.com/1/036/073.htm,,2026-12-09
+68634,NVIDIA Technical Blog,"NVIDIA Technical Blog
+- 
+        
+        Data Center / CloudHow to Validate an AI Factory Software Stack Ahead of Hardware Delivery
+- 
+        
+        RoboticsEnable Reasoning-Based Robotic Navigati",芯片与算力,2,否,NVIDIA,https://developer.nvidia.com/blog,"Dec 08, 2026",2026-12-09
+68635,"NVIDIA GTC Washington, D.C.: Building the Future of American Technology","NVIDIA is in Washington, D.C., showcasing the future of technology together with developers, researchers, industry leaders and the public sector. This is the place to...",企业动态,4,是,NVIDIA,https://blogs.nvidia.com/gtc-washington-dc-2026-news/,,2026-12-09
+68636,"Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",,芯片与算力,3,是,NVIDIA,https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/,,2026-12-09
+68637,"NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",,企业动态,5,是,NVIDIA,https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/,,2026-12-09
+68638,NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs,,企业动态,4,是,NVIDIA,https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/,,2026-12-09
+68639,NVIDIA Open Models Invite Researchers to Break Ground Across Fields,,技术突破,3,是,NVIDIA,https://blogs.nvidia.com/blog/neurips-open-models-research/,2026-12-07,2026-12-09
+68640,Accelerator & HBM Model,"AI InfrastructureDemand & installed base Bottoms-up demand forecast for AI accelerators and high-bandwidth memory across Nvidia, AMD, Google, AWS, Meta, Microsoft, Intel, and every major Chinese hyper",芯片与算力,3,是,SemiAnalysis,https://semianalysis.com/,,2026-12-09
+68641,GitHub starsInferenceXOpen-source inference benchmarks,,技术突破,1,否,SemiAnalysis,https://inferencex.semianalysis.com/,,2026-12-09
+68642,China and the United States Are Running Different AI Races in Africa,Jane Munga,政策监管,3,是,卡内基国际和平基金会,https://carnegieendowment.org/research/2026/11/china-and-the-united-states-are-running-different-ai-races-in-africa,,2026-12-09
+68643,What Does China Think About an AI Slowdown?,"Matt Sheehan,Sophie Zhuang",政策监管,4,是,卡内基国际和平基金会,https://carnegieendowment.org/research/2026/11/what-does-china-think-about-an-ai-slowdown,,2026-12-09
+68644,The AI Labor Debate: Three Views on the Future of Work,Teddy Tawil,人才市场,2,否,卡内基国际和平基金会,https://carnegieendowment.org/research/2026/04/the-ai-labor-debate-three-views-on-the-future-of-work,,2026-12-09
+68645,The Compute Coalition: How to Build the Future of AI in the Free World,"Alasdair Phillips-Robins,Teddy Tawil,Sam Winter-Levy",芯片与算力,2,否,卡内基国际和平基金会,https://carnegieendowment.org/research/2026/06/the-compute-coalition-how-to-build-the-future-of-ai-in-the-free-world,,2026-12-09
+68646,qwen.ai,"This page will automatically redirect in5seconds. If you are not redirected automatically, please click the button below.",产品发布,1,否,通义千问官方,https://qwen.ai/research,,2026-12-09
+68647,Gemini,"The latest news about Gemini. Chat to start writing, planning, learning and more with Google AI.",产品发布,2,否,Google Blog AI,https://blog.google/products/gemini/,,2026-12-09
+68648,Z.ai,"你好 我是 ZCode
+GLM模型
+新一代大模型全栈技术体系
+GLM-5.4
+GLM-5.4
+GLM-5.4：我们第一代采用Loop Transformer架构的旗舰模型，智能水平达到2-3T级模型。
+ZCode
+GLM-5.4 官方 Harness，多智能体开发更进一步
+与 GLM-5.4 深度联调，优化推理与工具调用。开箱即用，支持 BYOK，同等额度更高效。
+AutoGLM
+具备自主规划、推",产品发布,3,是,智谱AI官方,https://zhipu.ai/news,,2026-12-09
+68649,平台介绍,"智谱大模型开放平台
+[bigmodel.cn](http://bigmodel.cn)，提供功能丰富、灵活易用、高性价比的大模型 API 服务，支持模型精调、推理等，致力于构建高效通用的“一站式模型即服务” AI 开发新范式。
+平台能力
+模型调用
+通过 API 调用文本、图像、音视频等模型，接入业务系统或开发工具。
+联网搜索
+接入网页检索、问答增强或搜索智能体，为应用补充实时信息来源。
+全模态知识",产品发布,1,否,智谱AI官方,https://open.bigmodel.cn/dev/howuse/news,,2026-12-09
+68650,Better feedback for building with agents,"Agents are becoming a core part of software development, and fast, accurate feedback is essential infrastructure for building with them. Today we’re introducing AWS Emulator, a local environment for b",产品发布,2,否,Amazon/AWS,https://aws.amazon.com/blogs/aws-insights/better-feedback-for-building-with-agents/,,2026-12-09
+68651,Your last hardware decision shouldn’t decide what you build next.,"AWS launched TorchNeuron, which developers can use to run their existing PyTorch code natively on AWS Trainium with a configuration change instead of a rewrite. Making it cheaper to move between AI ch",芯片与算力,2,否,Amazon/AWS,https://aws.amazon.com/blogs/aws-insights/your-last-hardware-decision-shouldnt-decide-what-you-build-next/,,2026-12-09
+68652,"Wrong, not broken","Software operations has always asked one question: Is it broken? AI agents change that. Here’s the shift toward measuring correctness at the level of the run, and the thinking behind Amazon CloudWatch",产品发布,2,否,Amazon/AWS,https://aws.amazon.com/blogs/aws-insights/wrong-not-broken/,,2026-12-09
+68653,AWS helps agents do more with your data,"New AWS innovations, including Amazon Athena powered by DuckDB, Aurora PostgreSQL integration with S3 Tables, new Aurora capabilities and AWS Context, help AI agents explore business data economically",产品发布,2,否,Amazon/AWS,https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/,,2026-12-09
+68654,AWS builds for more ambitious agents,"At re:Invent, AWS announced Amazon Ergo, AWS Greenlight, and new Bedrock, Graviton5, and Trainium capabilities to help customers run AI agents at scale with the right quality, cost, and control.",产品发布,3,是,Amazon/AWS,https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/,,2026-12-09
+68655,AWS is making a higher standard of security possible,"At AWS re:Invent, AWS expanded AWS Continuum with new capabilities for software supply chain, threats, and agents, launched AWS Assurance, and added AWS WAF and Certificate Manager features, helping s",产品发布,2,否,Amazon/AWS,https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/,,2026-12-09
+68656,AWS builds new paths from idea to app for developers,"AWS makes it easier for developers and their coding agents to go from idea to app, with the new AWS Amplify for modern web app deployment, shared Kiro Crew for teams, AWS Emulator, Lambda Web Function",产品发布,2,否,Amazon/AWS,https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/,,2026-12-09
+68657,AWS Lambda now supports GPU instances for Event Functions on Lambda Managed Instances,"AWS Lambda now supports GPU instances (G-series) for Event Functions running on Lambda Managed Instances, enabling serverless GPU workloads like machine learning inference, media processing, and rende",产品发布,2,否,Amazon/AWS,https://aws.amazon.com/blogs/aws/aws-lambda-now-supports-gpu-instances-for-event-functions-on-lambda-managed-instances/,,2026-12-09
+68658,Reduce Amazon EMR and Amazon MWAA debugging time with custom agent skills,"Learn how to build custom AWS DevOps Agent skills for Amazon EMR and Amazon MWAA. Encode your team’s failure patterns as SKILL.md decision trees, deploy them to your Agent Space, and validate them wit",行业应用,1,否,Amazon/AWS,https://aws.amazon.com/blogs/big-data/reduce-amazon-emr-and-amazon-mwaa-debugging-time-with-custom-agent-skills/,,2026-12-09
+68659,Machine Learning,"Amazon Leo is Amazon’s low Earth orbit satellite broadband network. Its mission is to deliver fast, reliable internet to customers and communities around the world, and we’ve designed the system with ",芯片与算力,2,否,Amazon/AWS,https://www.amazon.science/research-areas/machine-learning,2027,2026-12-09
+68660,What makes a good research-oriented large language model?,,研究前沿,1,否,Nature Machine Intelligence,https://www.nature.com/articles/s42256-026-01354-1,2026-12-07,2026-12-09
+68661,Enhancing non-local interaction modelling for ab initio biomolecular calculations and simulations with ViSNet-PIMA,"Cui et al. introduce ViSNet-PIMA, an AI model that improves biomolecular simulations by learning long-range interactions between atoms, allowing it to predict molecular energies and forces more accura",研究前沿,2,否,Nature Machine Intelligence,https://www.nature.com/articles/s42256-026-01367-w,2026-12-07,2026-12-09
+68662,Simple three-dimensional pose features support human and machine social scene understanding,Qin et al. show that simple 3D pose features predict human judgements of social interactions better than most vision models and can improve model alignment with human social perception.,研究前沿,1,否,Nature Machine Intelligence,https://www.nature.com/articles/s42256-026-01347-0,2026-12-07,2026-12-09
+68663,SIMA 2,"An agent that plays, reasons, and learns with you in virtual 3D worlds.",研究前沿,4,是,Alphabet/Google,https://deepmind.google/research/projects/,,2026-12-09
+68664,Projects – Google Research,Our teams leverage research developments across domains to build tools and technology that impact billions of people. Sharing our learnings and tools to fuel progress in the field is core to our appro,研究前沿,3,是,Alphabet/Google,https://research.google/resources/our-projects/,,2026-12-09
+68665,Publications – Google Research,"Under review with Information Systems Journal (2027) (to appear)
+Preview abstract
+Generative AI (GenAI) is increasingly embedded in organizational decision-making, reshaping how judgment, oversight, a",研究前沿,2,否,Alphabet/Google,https://research.google/pubs/,,2026-12-09
+68666,"A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",,投融资,2,否,TechCrunch,https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/,2026-12-08,2026-12-09
+68667,Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million,,投融资,2,否,TechCrunch,https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/,2026-12-08,2026-12-09
+68668,Quiver debuts a newsreader that uses AI to organize articles by topic,,产品发布,1,否,TechCrunch,https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/,2026-12-08,2026-12-09
+68669,"Canva launches Cora, a new AI assistant, after layoffs and slowing growth",,产品发布,2,否,TechCrunch,https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/,2026-12-08,2026-12-09
+68670,Nori launches an AI agent to help families manage their everyday lives,,产品发布,1,否,TechCrunch,https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/,2026-12-08,2026-12-09
+68671,Roblox brings its AI game creation tool Build to the US,,产品发布,2,否,TechCrunch,https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/,2026-12-08,2026-12-09
+68672,Suno wants to redefine what counts as AI-generated music with new label,,产品发布,2,否,TechCrunch,https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/,2026-12-07,2026-12-09
+68673,US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed,,芯片与算力,3,是,TechCrunch,https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/,2026-12-08,2026-12-09
+68674,Google’s Nano Banana 3 adds layers to take on pro image editing,,产品发布,3,是,TechCrunch,https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/,2026-12-08,2026-12-09
+68675,Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity,,产品发布,1,否,TechCrunch,https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/,2026-12-08,2026-12-09
+68676,Nvidia keeps finding out about chip diversion from journalists,,芯片与算力,3,是,TechCrunch,https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/,2026-12-08,2026-12-09
+68677,火山方舟-火山引擎,"火山方舟
+方舟提供模型的推理、评测、精调等全流程服务，帮助您快速应用模型服务。同时提供稳定可靠的安全互信方案，保障用户的信息安全。方舟搭载了豆包及业界主流大模型，提供强大的模型能力，帮助您实现业务智能化和商业新增长。",产品发布,2,否,字节跳动AI,https://www.volcengine.com/docs/82379,,2026-12-09
+68678,豆包大模型-火山引擎,"优惠活动
+大模型
+产品
+解决方案
+定价
+更多
+登录
+注册
+豆包大模型-火山引擎
+豆包大模型
+豆包大模型
+豆包大模型
+更强模型
+更低价格
+更易落地
+180
+万亿
+日均 tokens 使用量
+0.15
+元起
+百万输入 tokens
+开启 AI 新体验
+控制台
+官方文档
+最新活动
+活动
+方舟 Agent Plan 上线，超全模态模型
+模型定价
+查看模型定价与计费方式
+最新模型
+热门
+Doubao-See",产品发布,4,是,字节跳动AI,https://www.volcengine.com/product/doubao,,2026-12-09
+68679,The Emerging AI 50 in NYC,,企业动态,2,否,CB Insights Newsletter,https://www.cbinsights.com/research/,,2026-12-09
+68680,CHIPS FOR AMERICA,,政策监管,3,是,CHIPS.gov,https://www.nist.gov/chips,,2026-12-09
+68681,Hacker News,"| 1. |  | [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) ([blog.google](from?site=blog.google)) | 
+|  | 438 points by [ollin](user?id=ollin) [2",产品发布,4,是,Hacker News,https://news.ycombinator.com/,,2026-12-09
+68682,Brazil Bets on Building Its Own AI Capabilities,Two new projects seek to boost the country’s supercomputing capacity,芯片与算力,3,是,IEEE Spectrum,https://spectrum.ieee.org/brazil-ai-supercomputers-llms,07 Dec 2026,2026-12-09
+68683,Secret AI Discoveries Prompt Cryptographers to Sound the Alarm,"No big threat has yet been disclosed, but the NSA hints at one",安全伦理,3,是,IEEE Spectrum,https://spectrum.ieee.org/rsa-cryptography-ai-nsa,6h,2026-12-09
+68684,"Malaysia Builds More Chips and Data Centers, Climbing Value Chain",The ambitious nation walks a fine line between tech giants,芯片与算力,3,是,IEEE Spectrum,https://spectrum.ieee.org/malaysia-chips-data-centers,07 Dec 2026,2026-12-09
+68685,下半年，AI估值回调了,,投融资,3,是,投资界,https://news.pedaily.cn/202612/572921.shtml,2026-12-08 09:29,2026-12-09
+68686,AI制药，礼来怎么看？,,行业应用,2,否,投资界,https://news.pedaily.cn/202612/572970.shtml,2026-12-08 22:18,2026-12-09
+68687,「极目天舒」获数千万元天使投资，纯视觉端侧大脑开辟规模化落地新路径,,投融资,1,否,投资界,https://news.pedaily.cn/202612/572968.shtml,2026-12-08 20:16,2026-12-09
+68688,一分钟成本低至100元，AI综艺火了？,,行业应用,2,否,投资界,https://news.pedaily.cn/202612/572961.shtml,2026-12-08 18:05,2026-12-09
+68689,OpenAI首席科学家罕见预警，AI预训练大爆发在即，人类必须设立停止点,,安全伦理,4,是,投资界,https://news.pedaily.cn/202612/572958.shtml,2026-12-08 18:01,2026-12-09
+68690,国产大模型，榨干每一滴算力,,芯片与算力,2,否,投资界,https://news.pedaily.cn/202612/572957.shtml,2026-12-08 17:58,2026-12-09
+68691,Claude用户投奔谷歌，反重力再烂都挡不住,,企业动态,2,否,投资界,https://news.pedaily.cn/202612/572959.shtml,2026-12-08 17:57,2026-12-09
+68692,谁在为AI选秀投票？,,行业应用,1,否,投资界,https://news.pedaily.cn/202612/572954.shtml,2026-12-08 17:53,2026-12-09
+68693,物理AI第一章，为什么是智驾？,,行业应用,2,否,投资界,https://news.pedaily.cn/202612/572951.shtml,2026-12-08 17:46,2026-12-09
+68694,潞晨科技完成新一轮融资，专注于大模型训练与推理优化,,投融资,2,否,投资界,https://news.pedaily.cn/202612/572950.shtml,2026-12-08 17:43,2026-12-09
+68695,奔驰罕见认错，L3自动驾驶到底该不该发力？,,行业应用,2,否,投资界,https://news.pedaily.cn/202612/572949.shtml,2026-12-08 17:42,2026-12-09
+68696,"NYT lawsuit says Musk designed Grok to steal breaking news, reconstruct stories",NYT wants all Grok models trained on its articles destroyed.,政策监管,3,是,Ars Technica,https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/,2026-12-08,2026-12-09
+68697,Car prices to tick up as AI data centers gobble up chips needed by automakers,Car buyers prepare to pay the toll as memory chip shortage comes for automakers.,芯片与算力,3,是,Ars Technica,https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/,2026-12-08,2026-12-09
+68698,"Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern","Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",安全伦理,1,否,Ars Technica,https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/,2026-12-08,2026-12-09
+68699,Paradox admits to AI-assisted writing afterCrusader Kings 3fans get suspicious,Admission highlights how Steam’s AI disclosure rules can be insufficient.,安全伦理,1,否,Ars Technica,https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/,2026-12-07,2026-12-09
+68700,Tidal is getting rid of 29 million AI songs nobody asked for,"About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",产品发布,2,否,Ars Technica,https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/,2026-12-07,2026-12-09
+68701,Publications,"- A policy research organization within Georgetown University’s Walsh School of Foreign Service, CSET provides decision-makers with data-driven analysis on the security implications of emerging techno",政策监管,1,否,Georgetown CSET,https://cset.georgetown.edu/publications/,,2026-12-09
+68702,Newsletters,"- A policy research organization within Georgetown University’s Walsh School of Foreign Service, CSET provides decision-makers with data-driven analysis on the security implications of emerging techno",政策监管,1,否,Georgetown CSET,https://cset.georgetown.edu/newsletters/,,2026-12-09
+68703,Blog,"Delve into insightful blog posts from CSET experts exploring the nexus of technology and policy. Navigate through in-depth analyses, expert op-eds, and thought-provoking discussions on inclusion and d",政策监管,1,否,Georgetown CSET,https://cset.georgetown.edu/blog/,,2026-12-09
+68704,实测阿里 HappyWan，我终于体会到了 AI 拍大片的快乐,,产品发布,1,否,APPSO,https://www.ifanr.com/1699339,2026-12-08,2026-12-09
+68705,国产大模型的天花板，不该由英伟达决定,,芯片与算力,2,否,APPSO,https://www.ifanr.com/1699315,2026-12-07,2026-12-09
+68706,64000 元的 FSD V14 入华实况：车技封神，但「科目一」挂科,,行业应用,2,否,APPSO,https://www.ifanr.com/1699290,2026-12-07,2026-12-09
+68707,苹果可能没有下一个 iPhone 了，但 AI 时代可以有下一个 iOS,,行业应用,2,否,APPSO,https://www.ifanr.com/1699109,2026-12-07,2026-12-09
+68708,早报｜曝苹果拟推AI版App Store/SK海力士24GB手机内存明年或停产/法拉第未来收到退市认定,,企业动态,2,否,APPSO,https://www.ifanr.com/1699040,2026-12-07,2026-12-09
+68709,MiniMax AI,"Research
+LLM
+MiniMax M4
+MiniMax M3.1 Flash
+MiniMax M3
+Multimodal
+MiniMax H3
+MiniMax H3 Image
+MiniMax Speech 2.8
+Explore H3 Family
+Latest Research
+All Blog
+API
+M Plan
+MiniMax Code
+Company
+Discover Mini",技术突破,1,否,MiniMax,https://www.minimax.io/news,,2026-12-09
+68710,Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort,,企业动态,2,否,Wired,https://www.wired.com/tag/artificial-intelligence/,ByJulian Chokkattu,2026-12-09
+68711,4 of Google’s Top AI Brains Are Leaving—and Launching Their Own AI Startup,,人才市场,3,是,Wired,https://www.wired.com/tag/machine-learning/,BySteven Levy,2026-12-09
+68712,ByteDance CEO Takes Direct Control of AI Division Amid Push to Catch Up With Rivals,"ByteDance CEO Rubo Liang is taking charge of AI development for the company as it tries to catch up to rivals such as Moonshot AI and DeepSeek. Liang is taking over as the head of Seed, the name of By",企业动态,3,是,The Information,https://www.theinformation.com/,2026-12-08,2026-12-09
+68713,"The AI Inflection Index’s Latest Signals on Custom Chips, Memory and Coding Agents",,芯片与算力,2,否,The Information,https://www.theinformation.com/articles/ai-inflection-indexs-latest-signals-custom-chips-memory-coding-agents,2026-12-07,2026-12-09
+68714,Why OpenAI Is Giving Away Millions Of Dollars Worth Of Credits To Early Cybersecurity Testers,,安全伦理,2,否,The Information,https://www.theinformation.com/articles/openai-giving-away-millions-dollars-worth-credits-early-cybersecurity-testers,2026-12-08,2026-12-09
+68715,JPMorgan in Talks With AI Firms to Integrate Card Payments by Personal Agents,,行业应用,3,是,The Information,https://www.theinformation.com/articles/jpmorgan-talks-ai-firms-integrate-card-payments-personal-agents,2026-12-07,2026-12-09
+68716,Applied AI,Laura Bratton takes you inside how businesses are using AI to automate work.,行业应用,1,否,The Information,https://www.theinformation.com/features/applied-ai,,2026-12-09
+68717,AI Agenda,"Stay ahead of the innovation and disruption happening in AI. Stephanie Palazzolo covers the tech, startups, companies and people making headlines.",行业应用,1,否,The Information,https://www.theinformation.com/features/ai-agenda,,2026-12-09
+68718,"Why SpaceX and Tesla Called Off Merger Talks, Inside the White House AI Policy Vacuum",,政策监管,3,是,The Information,https://www.theinformation.com/titv/b5v6i,2026-12-07,2026-12-09
+68719,White House Moves to Fill ‘Void’ on AI and Cyber Policy After Staff Upheavals,,政策监管,3,是,The Information,https://www.theinformation.com/articles/white-house-void-ai-cyber-policy-staff-upheavals,2026-12-07,2026-12-09
+68720,"Permitting Reform Helps AI Buildout, Even With Tech Playing the Villain",,政策监管,2,否,The Information,https://www.theinformation.com/articles/permitting-reform-helps-ai-buildout-tech-playing-villain,2026-12-07,2026-12-09
+68721,Journal of Machine Learning Research,"JMLR News
+  - 2022.07.20: New [special issue on climate change](/special_issues/climate_change.html).
+- 2022.02.18: New blog post: [Retrospectives from 20 Years of JMLR](/news/2022/retrospectives.html",研究前沿,1,否,JMLR,https://jmlr.org/news.html,,2026-12-09
+68722,Press,"ICML 2026 Press Information
+Resources:
+ICML Logo
+| svg (vector) | png (bitmap) | 
+Press Policy:
+[ICML 2026 Press Pass Application](https://forms.gle/z6RRZVVUgPPMRELt6). The application closed on 26 Ju",研究前沿,1,否,ICML,https://icml.cc/Conferences/2025/Press,,2026-12-09
+68723,百度智能云-“芯云模体”新全栈AI云,"最新活动
+产品
+解决方案
+千帆社区
+AI原生应用商店
+企业服务
+云市场
+合作与生态
+开发者
+服务与支持
+了解智能云
+备案
+文档
+管理控制台",产品发布,2,否,百度文心,https://cloud.baidu.com/article/ai,,2026-12-09
+68724,Press,"NeurIPS 2026 Press Information
+Media inquiries related to the conference can be made via email at [press@neurips.cc](mailto:press@neurips.cc).
+Press Application
+Make sure that you have a NeurIPS.cc ac",研究前沿,1,否,NeurIPS,https://neurips.cc/Conferences/2025/Press,,2026-12-09
+68725,NeurIPS 2026 Best Paper Awards,"Communication Chairs 20262026 Conferenceneurips2026 Congratulate the recipients of this year’s five Best Paper Awards and four Best Paper Runner-Up awards, which are announced at the opening of NeurIP",研究前沿,1,否,NeurIPS,https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/,2026-12-08,2026-12-09
+68726,Announcing the 2026 Sejnowski-Hinton Prize,"Communication Chairs 20262026 Conference The NeurIPS organizing committee is pleased to announce the winner of the 2026 Sejnowski-Hinton Prize: Kirkpatrick J, Pascanu R, Rabinowitz N, Veness J, Desjar",研究前沿,2,否,NeurIPS,https://blog.neurips.cc/2026/12/07/announcing-the-2026-sejnowski-hinton-prize/,2026-12-07,2026-12-09
+68727,Press,"ICLR Press Page
+Media Kit
+- ICLR 2026 [Fact Sheet](https://media.iclr.cc/Conferences/ICLR2026/ICLR2026_Fact_Sheet.pdf)
+- ICLR 2025 [Fact Sheet](https://media.iclr.cc/Conferences/ICLR2025/ICLR2025_Fact",研究前沿,1,否,ICLR,https://iclr.cc/Conferences/2025/Press,,2026-12-09
+68728,快速开始,"你可以通过 Kimi API 调用 Kimi K3.1 Pro 等模型。调用时，可以选择
+[Chat Completions API](/docs/api/chat)、
+[Responses API](/docs/api/responses)或
+[Messages API](/docs/api/messages)。创建 API Key、选择模型并配置
+base_url 后，即可直接通过 HTTP ",产品发布,2,否,月之暗面Kimi,https://platform.moonshot.cn/docs,,2026-12-09
+68729,SUTRADHARA : An Intelligent Orchestrator-Engine Co-design for Tool-based Agentic Inference,"Anish Biswas, Kanishk Goel, Srivarshinee S,Jayashree Mohan, Alind Khare,A. Parayil,Ramachandran Ramjee,Chetan Bansal 2027 Architectural Support for Programming Languages and Operating Systems| April 2",研究前沿,2,否,Microsoft,https://www.microsoft.com/en-us/research/publication/sutradhara-an-intelligent-orchestrator-engine-co-design-for-tool-based-agentic-inference/,,2026-12-09
+68730,GitHub Copilot and Developer Efficiency: An Observational Dose-Response Analysis,"Alex Heilman, Alex Kyllo,Emerson Murphy-Hill 2027 International Conference on Software Engineering| April 2027",研究前沿,2,否,Microsoft,https://www.microsoft.com/en-us/research/publication/github-copilot-and-developer-efficiency-an-observational-dose-response-analysis/,,2026-12-09
+68731,Use and Effects of LLMs in Peer Review: A Randomized Experiment and Survey at ICML 2026,"Sunnie S. Y. Kim,Wesley Deng,Jennifer Wortman Vaughan, Buxin Su, Wei-Jie Su, Alekh Agarwal, Sharon Li, Martin Jaggi,Daniel G. Goldstein, Nihar B. Shah,Miro Dudík December 2026",研究前沿,2,否,Microsoft,https://www.microsoft.com/en-us/research/publication/use-and-effects-of-llms-in-peer-review-a-randomized-experiment-and-survey-at-icml-2026/,"arXiv									|
+					December 2026",2026-12-09
+68732,Securing AI Agents with Information-Flow Control,"Manuel Costa,Boris Köpf,Aashish Kolluri,Andrew Paverd,Mark Russinovich,Ahmed Salem,Shruti Tople, Lukas Wutschitz, Santiago Zanella-Béguelin Neural Information Processing Systems (NeurIPS)| December 20",安全伦理,3,是,Microsoft,https://www.microsoft.com/en-us/research/publication/securing-ai-agents-with-information-flow-control/,,2026-12-09
+68733,Population-Aligned Persona Generation for LLM-based Social Simulation,"Zhengyu Hu, Zheyuan Xiao, Max Xiong, Yuxuan Lei, Tianfu Wang,Jianxun Lian, Kaize Ding, Ziang Xiao, Nicholas Jing Yuan, Xing Xie 2026 NeurIPS| December 2026",研究前沿,2,否,Microsoft,https://www.microsoft.com/en-us/research/publication/population-aligned-persona-generation-for-llm-based-social-simulation/,,2026-12-09
+68734,When Does Interaction Help? Representational Tradeoffs in Value-Based Imitation Learning,"Luca Viano, Antoine Moulin, Audrey Huang, Volkan Cevher, Philip Amortila,Dylan Foster 2026 NeurIPS| December 2026",研究前沿,3,是,Microsoft,https://www.microsoft.com/en-us/research/publication/when-does-interaction-help-representational-tradeoffs-in-value-based-imitation-learning/,,2026-12-09
+68735,A Cross-Interaction Neural Architecture for Submodular Functions,"Soutrik Sarangi, Aditya Singh, Vansh Maheshwari, Abir De 2026 NeurIPS| December 2026",研究前沿,2,否,Microsoft,https://www.microsoft.com/en-us/research/publication/a-cross-interaction-neural-architecture-for-submodular-functions/,,2026-12-09
+68736,A Process-Level Evaluation of LLM Discovery Agents,"Haorui Wang,Yuanqi Du,Hao Cheng,Baolin Peng, Chao Zhang,Weizhu Chen, Yelong Shen December 2026",研究前沿,2,否,Microsoft,https://www.microsoft.com/en-us/research/publication/a-process-level-evaluation-of-llm-discovery-agents/,,2026-12-09
+68737,NI Sampling++: Optimizing Token Order for Fast Discrete Diffusion Sampling with Reinforcement Learning,"Enshu Liu, Theodore Zhengde Zhao, Xuefei Ning,Zinan Lin, Yu Wang 2026 COLM| December 2026",研究前沿,2,否,Microsoft,https://www.microsoft.com/en-us/research/publication/ni-sampling-optimizing-token-order-for-fast-discrete-diffusion-sampling-with-reinforcement-learning/,,2026-12-09
+68738,"Forgotten, or just hidden? Stress testing how AI models unlearn","When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different pictu",安全伦理,3,是,Microsoft,https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/,,2026-12-09
+68739,TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient,AI coding agents can waste time and tokens relearning the same lessons. TokenEconomizer is an open-source plugin that builds on past sessions to cut costs while maintaining task success. It’s a path t,产品发布,2,否,Microsoft,https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/,,2026-12-09
+68740,"Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents","Microsoft researchers have discovered ""Lazarus,"" a backdoor technique that can reprogram dormant neurons in an AI model, causing an otherwise normal AI agent to execute malicious commands when a hidde",安全伦理,3,是,Microsoft,https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/,,2026-12-09
+68741,Formally verifying agent-written full-stack web apps with PDD Kit,AI agents can generate code at a scale that’s hard for humans to review line-by-line. PDD Kit helps ensure the code is doing what the developer intended by creating formal specifications and testing a,安全伦理,2,否,Microsoft,https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit/,,2026-12-09
+68742,From synthetic enterprise data evaluations to real Microsoft Copilot AI confidence,"Evaluating Microsoft Copilot at enterprise scale requires test data that captures the full complexity of real organizations, yet real enterprise data contains sensitive information that cannot be used",行业应用,3,是,Microsoft,https://www.microsoft.com/en-us/research/blog/from-synthetic-enterprise-data-evaluations-to-real-microsoft-copilot-ai-confidence/,,2026-12-09
+68743,Flint-interactive: A language for creating interactive data visualizations,"Flint-interactive gives AI agents a language for creating interactive visualizations. Click a chart, filter data, highlight related content, and explore beyond the view the author originally chose.",技术突破,2,否,Microsoft,https://www.microsoft.com/en-us/research/blog/flint-interactive-a-language-for-creating-interactive-data-visualizations/,,2026-12-09
+68744,Simulating student learning for better AI tutoring,"StudentSim is a research system for evaluating and improving AI tutoring tools before they are tested with learners. It models how individuals may engage with tutors, giving feedback to improve tutor ",研究前沿,2,否,Microsoft,https://www.microsoft.com/en-us/research/blog/simulating-student-learning-for-better-ai-tutoring/,,2026-12-09
+68745,"Agent Lightning v1.0: A 3,500-Line Lightweight Agentic RL Framework for Training Agents with Real Harnesses","Training AI agents with reinforcement learning can be challenging because their tools, context, and decision-making are managed by complex frameworks. Agent Lightning connects existing agents to RL tr",技术突破,3,是,Microsoft,https://www.microsoft.com/en-us/research/blog/agent-lightning-v1-0-a-3500-line-lightweight-agentic-rl-framework-for-training-agents-with-real-harnesses/,,2026-12-09
+68746,Forecasting space weather risks on power grids,Extreme space-weather events can damage power systems on Earth and degrade GPS accuracy and satellite operations. A new machine learning system can predict where damage is likely to occur 30-60 minute,行业应用,3,是,Microsoft,https://www.microsoft.com/en-us/research/blog/forecasting-space-weather-risks-on-power-grids/,,2026-12-09
+68747,Introducing Quine: An AI research system designed for the complexity of biology,"Biology doesn't operate in silos, and neither should the AI representation of it. Quine is an early-stage research effort to create a multimodal world model of biology. By connecting insights across b",研究前沿,3,是,Microsoft,https://www.microsoft.com/en-us/research/blog/introducing-quine-an-ai-research-system-designed-for-the-complexity-of-biology/,,2026-12-09
+68748,Aurora 1.5: Extending open foundation models for weather and Earth-system applications,,技术突破,3,是,Microsoft,https://www.microsoft.com/en-us/research/blog/aurora-1-5-extending-open-foundation-models-for-weather-and-earth-system-applications/,,2026-12-09
+68749,Can we AI our way to a more sustainable world? [Podcast],,行业应用,2,否,Microsoft,https://www.microsoft.com/en-us/research/podcast/can-we-ai-our-way-to-a-more-sustainable-world/,,2026-12-09
+68750,Updates & Insights,"Whether it’s pushing boundaries in science, helping companies strategically adopt AI or building individuals’ AI capabilities, there’s always something happening at Amii.
+Featured Story
+Amii Leads Nat",企业动态,1,否,Amii,https://www.amii.ca/updates-insights,,2026-12-09
+68751,Solomon Outlines Canada's $2.7B AI Strategy,"Wise Voter- Nov 26, 2026",政策监管,3,是,Amii,https://wisevoter.com/world/ca/2026/11/26/solomon-canada-ai-strategy-2-7-billion,,2026-12-09
+68752,AI-ready graduates a challenge in Canada: report,"Human Resources Director- Nov 26, 2026",人才市场,1,否,Amii,https://www.hcamag.com/ca/specialization/transformation/ai-ready-graduates-a-challenge-in-canada-report/598967,,2026-12-09
+68753,"The man who says AI is a big, scary hoax...for now","National Post- Nov 22, 2026",安全伦理,1,否,Amii,https://nationalpost.com/news/the-man-who-says-ai-is-a-big-scary-hoax-for-now/,,2026-12-09
+68754,AI Series: How AI coding could be responsible for recent outages,"CBC Daybreak Alberta- Nov 22, 2026",安全伦理,1,否,Amii,https://www.cbc.ca/player/play/audio/9.7431781,,2026-12-09
+68755,AI is being incorporated into cellular agriculture processes to accelerate development and reduce costs,"EcoPortal- Oct 29, 2026",行业应用,1,否,Amii,https://www.ecoportal.net/tecnologia/la-ia-agricultura-celular/,,2026-12-09
+68756,Amii Expands AI Adoption Partnership to Support 25 More Businesses,"Unite AI- Oct 29, 2026",企业动态,1,否,Amii,https://www.unite.ai/amii-expands-ai-adoption-partnership-businesses/,,2026-12-09
+68757,Amii to Equip More Businesses with Local AI Solutions Following Fresh Federal Funding,"Calgary Tech- Oct 29, 2026",政策监管,2,否,Amii,https://calgary.tech/2026/10/29/amii-equip-businesses-local-ai-solutions-federal-funding/,,2026-12-09
+68758,Ottawa expands AI support across the Prairies,"Digital Journal- Oct 27, 2026",政策监管,2,否,Amii,https://www.digitaljournal.com/article/ottawa-expands-ai-support-across-the-prairies/,,2026-12-09
+68759,Can AI Tell Me If I Have Breast Cancer?,"CBC The Dose- Oct 22, 2026",行业应用,1,否,Amii,https://www.cbc.ca/listen/cbc-podcasts/410-the-dose,,2026-12-09
+68760,The Path to Super Intelligence: Alberta Plan co-author on reinforcement learning & AI-Powered Prosthetics,"TechSurge: Deep Tech VC Podcast- Oct 21, 2026",研究前沿,1,否,Amii,https://www.techsurgepodcast.com/podcasts/patrick-pilarski-alberta-plan-co-author-on-reinforcement-learning-ai-powered-prosthetics,,2026-12-09
+68761,"The case for urgently training 400,000 Canadian teachers on AI","Be Giant- Sep 23, 2026",人才市场,2,否,Amii,https://www.begiant.ca/stories/people/ai-education-teacher-training,,2026-12-09
+68762,Robotics researchers build on Edmonton’s AI legacy,"Taproot- Sep 22, 2026",研究前沿,1,否,Amii,https://edmonton.taproot.news/news/2026/09/22/robotics-researchers-build-on-edmontons-ai-legacy,,2026-12-09
+68763,Mila negotiating new federal funding after being tasked with open-source AI file,"Betakit- Sep 17, 2026",政策监管,2,否,Amii,https://betakit.com/mila-negotiating-new-federal-funding-after-being-tasked-with-open-source-ai-file/,,2026-12-09
+68764,Algonquin College joins national AI workforce readiness consortium,"Algonquin College- Sep 16, 2026",人才市场,1,否,Amii,https://www.algonquincollege.com/news/2026/09/16/algonquin-college-joins-national-ai-workforce-readiness-consortium/,,2026-12-09
+68765,Canada and Germany show what a middle-power AI bet looks like,"Digital Journal- Sep 16, 2026",政策监管,2,否,Amii,https://www.digitaljournal.com/article/canada-and-germany-show-what-a-middle-power-ai-bet-looks-like/,,2026-12-09
+68766,Q&A: Amii CEO explains why Canada’s AI literacy initiative is about agency,"Betakit- Sep 11, 2026",人才市场,1,否,Amii,https://betakit.com/qa-amii-ceo-explains-why-canadas-ai-literacy-initiative-is-about-agency/,,2026-12-09
+68767,Foundation Model MiniCPM,"Small but powerful, hybrid thinking with 512K context",技术突破,2,否,面壁智能,https://www.modelbest.cn/,,2026-12-09
+68768,Core research areasExplore Vector’s AI research focus areas and priorities,Explore Vector’s AI research focus areas and priorities,研究前沿,1,否,Vector Institute,https://vectorinstitute.ai/research-talent/core-research-areas/,,2026-12-09
+68769,"Research TeamConnect with Vector’s world-class faculty, researchers, and scientific leaders","Connect with Vector’s world-class faculty, researchers, and scientific leaders",研究前沿,1,否,Vector Institute,https://vectorinstitute.ai/research-talent/research-team/,,2026-12-09
+68770,"Publications and papersAccess research publications, papers, and open-source AI toolkits","Access research publications, papers, and open-source AI toolkits",研究前沿,1,否,Vector Institute,https://vectorinstitute.ai/research-talent/publications-and-papers/,,2026-12-09
+68771,AI EngineeringEngineering solutions that transform AI research into industry applications,Engineering solutions that transform AI research into industry applications,行业应用,1,否,Vector Institute,https://vectorinstitute.ai/research-talent/ai-engineering/,,2026-12-09
+68772,"StudentsScholarships, internships, and development programs emerging AI professionals","Scholarships, internships, and development programs emerging AI professionals",人才市场,1,否,Vector Institute,https://vectorinstitute.ai/research-talent/students/,,2026-12-09
+68773,"Hire AI TalentConnect with exceptional AI researchers, graduates, and professionals","Connect with exceptional AI researchers, graduates, and professionals",人才市场,1,否,Vector Institute,https://vectorinstitute.ai/research-talent/hire-ai-talent/,,2026-12-09
+68774,Research OpportunitiesExplore opportunities to join Vector’s Research Community,Explore opportunities to join Vector’s Research Community,人才市场,1,否,Vector Institute,https://vectorinstitute.ai/research-talent/research-opportunities/,,2026-12-09
+68775,Vector Institute awards 100 scholarships to Ontario’s top AI graduate students,,人才市场,1,否,Vector Institute,https://vectorinstitute.ai/insights/ai-research-insights/,,2026-12-09
+68776,The LogicBig businesses are creating their own tests to find the best AI models,Big businesses are creating their own tests to find the best AI models,行业应用,2,否,Vector Institute,https://thelogic.co/news/ai-testing-benchmarks-rbc-manulife/,,2026-12-09
+68777,Full Circle (Deloitte podcast)Ambition interrupted: Building Ai without losing control,Ambition interrupted: Building Ai without losing control,安全伦理,1,否,Vector Institute,https://open.spotify.com/episode/0m7YhvabjIvXme2ort1THf?si=HX1muuLcQxaaNIvPbqpiPQ&nd=1&dlsi=f7ac306bd82c4e02,,2026-12-09
+68778,Betakit‘Canada’s edge in applied AI’ with Nvidia and Waabi leaders,‘Canada’s edge in applied AI’ with Nvidia and Waabi leaders,行业应用,2,否,Vector Institute,https://betakit.com/canadas-edge-in-applied-ai-with-nvidia-and-waabi-leaders/,,2026-12-09
+68779,University of Toronto NewsAI used to ‘democratize’ how we predict the weather,AI used to ‘democratize’ how we predict the weather,行业应用,2,否,Vector Institute,https://www.utoronto.ca/news/ai-used-democratize-how-we-predict-weather,,2026-12-09
+68780,Venture BeatThe rise of prompt ops: Tackling hidden AI costs from bad inputs and context bloat,The rise of prompt ops: Tackling hidden AI costs from bad inputs and context bloat,技术突破,1,否,Vector Institute,https://venturebeat.com/ai/the-rise-of-prompt-ops-tackling-hidden-ai-costs-from-bad-inputs-and-context-bloat,,2026-12-09
+68781,BetakitMost Canadian companies are walking the AI adoption race: report,Most Canadian companies are walking the AI adoption race: report,行业应用,2,否,Vector Institute,https://betakit.com/most-canadian-companies-are-walking-the-ai-adoption-race-report/,,2026-12-09
+68782,Toronto Star‘AI is Toronto’s hidden opportunity:’ Experts discuss how AI will reshape the workplace and transform Canadian industries,‘AI is Toronto’s hidden opportunity:’ Experts discuss how AI will reshape the workplace and transform Canadian industries,行业应用,2,否,Vector Institute,https://www.thestar.com/business/ai-is-torontos-hidden-opportunity-experts-discuss-how-ai-will-reshape-the-workplace-and-transform/article_7a2b98a3-4ee5-4140-b350-9b735ff0226b.html,,2026-12-09
+68783,Toronto StarIn the fast-paced AI sector – ‘key to our economic destiny’ – Canada is moving in slow motion,In the fast-paced AI sector – ‘key to our economic destiny’ – Canada is moving in slow motion,行业应用,2,否,Vector Institute,https://www.thestar.com/business/opinion/in-the-fast-paced-ai-sector-key-to-our-economic-destiny-canada-is-moving-in/article_d40b1566-40b9-49ac-929a-18f276ecdadb.html,,2026-12-09
+68784,Contact us,"We’d love to talk about AI research, issues, and trends. Email us with your inquiries.",企业动态,1,否,Vector Institute,https://vectorinstitute.ai/insights/newsroom/,,2026-12-09
+68785,"AI Video Generator for Text, Image & Reference Videos","Dedicated to create
+Vidu App
+An all-in-one collaborative creation app that brings imagination to life, anytime, anywhere.
+Product Plans
+Flexible plans tailored to your needs. Individual plans empower ",产品发布,1,否,Vidu AI,https://www.vidu.com/,,2026-12-09
+68786,AI&大模型,"首页
+AI会议
+hot
+AI课程
+hot
+Token Plan
+hot
+报告
+HarmonyOS
+Snowflake
+new
+视频
+更多
+写点什么
+创作场景
+记录自己日常工作的实践、心得
+发表对生活和职场的感悟
+针对感兴趣的事件发表随笔或者杂谈
+从 0 到 1 详细介绍你掌握的一门语言、一个技术，或者一个兴趣、爱好
+或者，就直接把你的个人博客、公众号直接搬到这里
+登录
+/
+注册
+企业动态
+行业深度",企业动态,1,否,InfoQ,https://www.infoq.cn/topic/AI,,2026-12-09
+68787,"09:58 ET1HMX introduces Nexus Engine, the first embodiment engine for AI, robotics, and VR1HMX, the leading global provider of human-machine experience solutions, today announced Nexus Engine, the embodiment engine for AI, robotics, and VR....","1HMX, the leading global provider of human-machine experience solutions, today announced Nexus Engine, the embodiment engine for AI, robotics, and VR....",产品发布,3,是,PR Newswire,http://www.prnewswire.com/news-releases/1hmx-introduces-nexus-engine-the-first-embodiment-engine-for-ai-robotics-and-vr-302960712.html,,2026-12-09
+68788,"08:30 ETFF EAI Robotics Ecosystem (FFR) Announces Initiation of Research Coverage by Litchfield Hills Research with Buy Rating and $4 Price TargetFF EAI Robotics Ecosystem Inc. (Nasdaq: FFR) (""FFR"" or the ""Company""), a U.S.-based embodied AI robotics company, today announced that Theodore R....","FF EAI Robotics Ecosystem Inc. (Nasdaq: FFR) (""FFR"" or the ""Company""), a U.S.-based embodied AI robotics company, today announced that Theodore R....",投融资,1,否,PR Newswire,http://www.prnewswire.com/news-releases/ff-eai-robotics-ecosystem-ffr-announces-initiation-of-research-coverage-by-litchfield-hills-research-with-buy-rating-and-4-price-target-302959965.html,,2026-12-09
+68789,"07:05 ETAutomation Anywhere Named to Inc.'s 2026 Best in Business List in Best AI ImplementationAutomation Anywhere, a leader in agentic automation and orchestration for the enterprise, is proud to announce its inclusion on Inc.'s 2026 Best in...","Automation Anywhere, a leader in agentic automation and orchestration for the enterprise, is proud to announce its inclusion on Inc.'s 2026 Best in...",行业应用,1,否,PR Newswire,http://www.prnewswire.com/news-releases/automation-anywhere-named-to-incs-2026-best-in-business-list-in-best-ai-implementation-302959966.html,,2026-12-09
+68790,"Dec 07, 2026, 21:01 ET« Seul on va plus vite, ensemble on va plus loin » : EngineAI souhaite construire un écosystème mondial lors de sa Worldwide Developer ConferenceEngineAI, un professionnel de l'innovation en robotique humanoïde, a organisé sa première EngineAI Worldwide Developer Conference à S","EngineAI, un professionnel de l'innovation en robotique humanoïde, a organisé sa première EngineAI Worldwide Developer Conference à Shenzhen, en...",企业动态,2,否,PR Newswire,http://www.prnewswire.com/news-releases/-seul-on-va-plus-vite-ensemble-on-va-plus-loin---engineai-souhaite-construire-un-ecosysteme-mondial-lors-de-sa-worldwide-developer-conference-302959769.html,,2026-12-09
+68791,"Dec 07, 2026, 09:15 ETHitachi at CES 2027: Welcome to the World of Intelligent InfrastructureHitachi, Ltd. (TSE: 6501, ""Hitachi"") today announced plans to showcase its latest innovations harnessing advanced AI, physical AI, and domain...","Hitachi, Ltd. (TSE: 6501, ""Hitachi"") today announced plans to showcase its latest innovations harnessing advanced AI, physical AI, and domain...",行业应用,2,否,PR Newswire,http://www.prnewswire.com/news-releases/hitachi-at-ces-2027-welcome-to-the-world-of-intelligent-infrastructure-302959163.html,,2026-12-09
+68792,"Dec 07, 2026, 06:11 ETFrom EVs to Robotaxis: VinFast Charts Its Next Chapter in Intelligent MobilityAs empty driver's seats become an increasingly familiar sight on city streets, the global automotive industry faces a fundamental question: how does...","As empty driver's seats become an increasingly familiar sight on city streets, the global automotive industry faces a fundamental question: how does...",行业应用,2,否,PR Newswire,http://www.prnewswire.com/news-releases/from-evs-to-robotaxis-vinfast-charts-its-next-chapter-in-intelligent-mobility-302958906.html,,2026-12-09
+68793,"Dec 04, 2026, 08:00 ETXbotGo präsentiert seine Falcon Fleet auf der Sports Tech Nation München, im Vorfeld der Demonstration auf der CES 2027.XbotGo stellte den Teilnehmern der Sports Tech Nation (STN) München, die vom 1. bis 2. Dezember stattfand, sein wachsendes Portfolio an KI-gestützter ...","XbotGo stellte den Teilnehmern der Sports Tech Nation (STN) München, die vom 1. bis 2. Dezember stattfand, sein wachsendes Portfolio an KI-gestützter ...",产品发布,1,否,PR Newswire,http://www.prnewswire.com/news-releases/xbotgo-prasentiert-seine-falcon-fleet-auf-der-sports-tech-nation-munchen-im-vorfeld-der-demonstration-auf-der-ces-2027-302957767.html,,2026-12-09
+68794,"Dec 04, 2026, 08:00 ETXbotGo presenta Falcon Fleet en Sports Tech Nation Munich, antes de su demostración en CES 2027XbotGo ha dado a conocer a los asistentes de Sports Tech Nation (STN) Munich, celebrada del 1 al 2 de diciembre, su creciente cartera de tecnología...","XbotGo ha dado a conocer a los asistentes de Sports Tech Nation (STN) Munich, celebrada del 1 al 2 de diciembre, su creciente cartera de tecnología...",产品发布,1,否,PR Newswire,http://www.prnewswire.com/news-releases/xbotgo-presenta-falcon-fleet-en-sports-tech-nation-munich-antes-de-su-demostracion-en-ces-2027-302957884.html,,2026-12-09
+68795,"Dec 04, 2026, 08:00 ETXbotGo Previews Falcon Fleet at Sports Tech Nation Munich, Ahead of CES 2027 DemonstrationXbotGo introduced attendees at Sports Tech Nation (STN) Munich, held December 1–2, to its expanding portfolio of AI-powered sports technology,...","XbotGo introduced attendees at Sports Tech Nation (STN) Munich, held December 1–2, to its expanding portfolio of AI-powered sports technology,...",产品发布,1,否,PR Newswire,http://www.prnewswire.com/news-releases/xbotgo-previews-falcon-fleet-at-sports-tech-nation-munich-ahead-of-ces-2027-demonstration-302957689.html,,2026-12-09
+68796,"Dec 04, 2026, 08:00 ETXbotGo présente en avant-première le système Falcon Fleet au salon Sports Tech Nation de Munich, avant sa démonstration au CES 2027XbotGo a présenté aux participants du sommet Sports Tech Nation (STN) Munich, qui s'est tenu les 1er et 2 décembre, son portefeuille croissant de..","XbotGo a présenté aux participants du sommet Sports Tech Nation (STN) Munich, qui s'est tenu les 1er et 2 décembre, son portefeuille croissant de...",产品发布,1,否,PR Newswire,http://www.prnewswire.com/news-releases/xbotgo-presente-en-avant-premiere-le-systeme-falcon-fleet-au-salon-sports-tech-nation-de-munich-avant-sa-demonstration-au-ces-2027-302957933.html,,2026-12-09
+68797,"Dec 03, 2026, 12:11 ETDer PUDU D5 von Pudu Robotics nimmt an einer wissenschaftlichen Expedition zu einem Gletscher in China teilPudu Robotics, ein weltweit führendes Unternehmen im Bereich der kommerziellen Robotik, gab heute bekannt, dass sein vierbeiniger Roboter PUDU D5...","Pudu Robotics, ein weltweit führendes Unternehmen im Bereich der kommerziellen Robotik, gab heute bekannt, dass sein vierbeiniger Roboter PUDU D5...",行业应用,1,否,PR Newswire,http://www.prnewswire.com/news-releases/der-pudu-d5-von-pudu-robotics-nimmt-an-einer-wissenschaftlichen-expedition-zu-einem-gletscher-in-china-teil-302957145.html,,2026-12-09
+68798,"Apr 13, 2026, 10:00 ETLucid Software integrates real-time visual context into ChatGPT with MCP server app","Lucid Software, the leader in AI-driven work acceleration, today announced the launch of its Lucid app for ChatGPT, which enables users to search, summarize, and generate Lucid documents directly in..",产品发布,2,否,PR Newswire,https://www.prnewswire.com/news-releases/telecommunications-latest-news/,,2026-12-09
+68799,"Jun 12, 2026, 13:05 ETRelativity Acquires Gavel to Extend its AI Platform for Legal Data Intelligence into Microsoft Word","Relativity, a legal data intelligence company, today announced its acquisition of Gavel, an AI-native legal technology company whose solutions are used by thousands of legal professionals to draft,...",企业动态,3,是,PR Newswire,https://www.prnewswire.com/news-releases/consumer-technology-latest-news/,,2026-12-09
+68800,"14:25 ETLeading Global Investors Gather at Asset Abu Dhabi as AI and Private Markets Reshape AllocationAbu Dhabi Finance Week (ADFW), the flagship event hosted by ADGM, entered its second day with Asset Abu Dhabi. The event brought together some of the ...","Abu Dhabi Finance Week (ADFW), the flagship event hosted by ADGM, entered its second day with Asset Abu Dhabi. The event brought together some of the ...",投融资,2,否,PR Newswire,https://www.prnewswire.com/news-releases/leading-global-investors-gather-at-asset-abu-dhabi-as-ai-and-private-markets-reshape-allocation-302960994.html,,2026-12-09
+68801,"14:00 ETAragon Research Unveils the 2027 Globe™ for the Intelligent Contact Center: The Cognitive Orchestration EraAragon Research, Inc. today released its eighth annual evaluation of the contact center market, ""The Aragon Research Globe™ for the Intelligent...","Aragon Research, Inc. today released its eighth annual evaluation of the contact center market, ""The Aragon Research Globe™ for the Intelligent...",研究前沿,2,否,PR Newswire,https://www.prnewswire.com/news-releases/aragon-research-unveils-the-2027-globe-for-the-intelligent-contact-center-the-cognitive-orchestration-era-302960892.html,,2026-12-09
+68802,"13:48 ETInnovative Solutions Launches the Innovative Portfolio Program for AI Value Creation Across Private Equity PortfoliosInnovative Solutions, an Amazon Web Services (AWS) Premier Tier Services Partner that provides data and AI services for growing enterprises, today...","Innovative Solutions, an Amazon Web Services (AWS) Premier Tier Services Partner that provides data and AI services for growing enterprises, today...",企业动态,2,否,PR Newswire,https://www.prnewswire.com/news-releases/innovative-solutions-launches-the-innovative-portfolio-program-for-ai-value-creation-across-private-equity-portfolios-302960951.html,,2026-12-09
+68803,"13:42 ETCognixion Granted U.S. Patent as It Builds at the Intersection of Brain-Computer Interfaces, Augmented Reality and AICognixion Corporation, which develops brain-computer interface (BCI) and assistive communication technology for people with severe speech and motor...","Cognixion Corporation, which develops brain-computer interface (BCI) and assistive communication technology for people with severe speech and motor...",技术突破,1,否,PR Newswire,https://www.prnewswire.com/news-releases/cognixion-granted-us-patent-as-it-builds-at-the-intersection-of-brain-computer-interfaces-augmented-reality-and-ai-302960946.html,,2026-12-09
+68804,"13:33 ETiFLYTEK anuncia una promoción navideña para todos los dispositivos y paquetes AINOTEiFLYTEK ha anunciado su promoción navideña, que ofrece un 20% de descuento en todos los dispositivos AINOTE —tanto en unidades individuales como en...","iFLYTEK ha anunciado su promoción navideña, que ofrece un 20% de descuento en todos los dispositivos AINOTE —tanto en unidades individuales como en...",产品发布,1,否,PR Newswire,https://www.prnewswire.com/news-releases/iflytek-anuncia-una-promocion-navidena-para-todos-los-dispositivos-y-paquetes-ainote-302960936.html,,2026-12-09
+68805,"13:23 ETTerraFlow Energy Announces AI Infrastructure Center of Excellence in Collaboration with Dell Technologies, NVIDIA, WWT and DG MatrixTerraFlow Energy today announced plans to develop an AI Infrastructure Center of Excellence that brings together technologies from Dell Technologies, ...","TerraFlow Energy today announced plans to develop an AI Infrastructure Center of Excellence that brings together technologies from Dell Technologies, ...",企业动态,2,否,PR Newswire,https://www.prnewswire.com/news-releases/terraflow-energy-announces-ai-infrastructure-center-of-excellence-in-collaboration-with-dell-technologies-nvidia-wwt-and-dg-matrix-302960930.html,,2026-12-09
+68806,"13:15 ETMaven Clinic Raises the Bar for Fertility and Maternity Care With New AI and Clinical InnovationsMaven Clinic, the world's largest virtual clinic for women and families, today announced advancements to its fertility and maternity programs,...","Maven Clinic, the world's largest virtual clinic for women and families, today announced advancements to its fertility and maternity programs,...",产品发布,1,否,PR Newswire,https://www.prnewswire.com/news-releases/maven-clinic-raises-the-bar-for-fertility-and-maternity-care-with-new-ai-and-clinical-innovations-302960808.html,,2026-12-09
+68807,"13:00 ETPlume Wins Fast Mode 2026 Broadband Access Accelerator and CTO of the Year AwardsPlume Design, Inc. (""Plume""), the award-winning AI-native platform used by more than 450 internet service providers (ISPs) across 60+ countries to...","Plume Design, Inc. (""Plume""), the award-winning AI-native platform used by more than 450 internet service providers (ISPs) across 60+ countries to...",企业动态,1,否,PR Newswire,https://www.prnewswire.com/news-releases/plume-wins-fast-mode-2026-broadband-access-accelerator-and-cto-of-the-year-awards-302960878.html,,2026-12-09
+68808,"12:09 ETFlozic Brings Its AI Agent Builder to ChatGPT and Claude, Letting Anyone Build AI Agents and App Automations Just by Describing ThemFlozic, the AI agent and workflow automation platform from Snappy LLC, today announced the launch of Flozic Agent Builder in ChatGPT and Flozic Agent ...","Flozic, the AI agent and workflow automation platform from Snappy LLC, today announced the launch of Flozic Agent Builder in ChatGPT and Flozic Agent ...",产品发布,3,是,PR Newswire,https://www.prnewswire.com/news-releases/flozic-brings-its-ai-agent-builder-to-chatgpt-and-claude-letting-anyone-build-ai-agents-and-app-automations-just-by-describing-them-302960860.html,,2026-12-09
+68809,"11:00 ETiboss Brings Post-Quantum Cryptography (PQC) to Every Connectioniboss, a unified AI and data security platform, today announced that post-quantum secure connections are available now across its Zero Trust platform....","iboss, a unified AI and data security platform, today announced that post-quantum secure connections are available now across its Zero Trust platform....",产品发布,2,否,PR Newswire,https://www.prnewswire.com/news-releases/iboss-brings-post-quantum-cryptography-pqc-to-every-connection-302960546.html,,2026-12-09
+68810,"09:24 ETNeurovia AI Enters Strategic Partnership with Al Jazeera Telecom in Iraq, Targeting Over 2,500 Cameras and 3 Petabytes of Visual DataNeurovia AI, an Abu Dhabi-headquartered artificial intelligence and visual data technology company within Robo.ai Inc. (NASDAQ: AiiO), today...","Neurovia AI, an Abu Dhabi-headquartered artificial intelligence and visual data technology company within Robo.ai Inc. (NASDAQ: AiiO), today...",企业动态,1,否,PR Newswire,https://www.prnewswire.com/news-releases/neurovia-ai-enters-strategic-partnership-with-al-jazeera-telecom-in-iraq-targeting-over-2-500-cameras-and-3-petabytes-of-visual-data-302960666.html,,2026-12-09
+68811,"09:12 ETCallRail Makes Call and Lead Insights More Accessible with MCP Connector and Ask Ringo™CallRail, the AI-powered lead engagement platform, today announced two ways for agencies and small businesses to enable AI to work with and analyze...","CallRail, the AI-powered lead engagement platform, today announced two ways for agencies and small businesses to enable AI to work with and analyze...",产品发布,1,否,PR Newswire,https://www.prnewswire.com/news-releases/callrail-makes-call-and-lead-insights-more-accessible-with-mcp-connector-and-ask-ringo-302960650.html,,2026-12-09
+68812,"18:00 ISTLeapXpert Brings AI Agents Into Client Conversations, Governed Like EmployeesLeapXpert, the leader in Governed Communication Intelligence, today announced LeapXpert Communications Platform 4.0, which allows firms to bring AI...","LeapXpert, the leader in Governed Communication Intelligence, today announced LeapXpert Communications Platform 4.0, which allows firms to bring AI...",产品发布,1,否,PR Newswire,https://www.prnewswire.com/il/news-releases/leapxpert-brings-ai-agents-into-client-conversations-governed-like-employees-302960725.html,,2026-12-09
+68813,"17:00 ISTDuality Collaborates with Intel and Red Hat to enable Customer-Controlled Sovereign AI Across Hybrid EnvironmentsDuality Technologies, the secure AI company, today announced a collaboration with Intel and Red Hat to enable governments and regulated enterprises...","Duality Technologies, the secure AI company, today announced a collaboration with Intel and Red Hat to enable governments and regulated enterprises...",企业动态,2,否,PR Newswire,https://www.prnewswire.com/il/news-releases/duality-collaborates-with-intel-and-red-hat-to-enable-customer-controlled-sovereign-ai-across-hybrid-environments-302960658.html,,2026-12-09
+68814,"16:00 ISTFormer CyberArk Marketing Leader Andrea Benson Joins Akeyless as CMO Amid Surging Demand for AI Agent Security and Post-Quantum CryptographyAkeyless, the Runtime Identity Security platform for AI agents, machines, and humans, today announced the appointment of Andrea Benson as Chief...","Akeyless, the Runtime Identity Security platform for AI agents, machines, and humans, today announced the appointment of Andrea Benson as Chief...",人才市场,1,否,PR Newswire,https://www.prnewswire.com/il/news-releases/former-cyberark-marketing-leader-andrea-benson-joins-akeyless-as-cmo-amid-surging-demand-for-ai-agent-security-and-post-quantum-cryptography-302960437.html,,2026-12-09
+68815,"15:30 ISTCellebrite Names Eldad Chai Chief Product and Technology OfficerCellebrite (Nasdaq: CLBT), a global leader in AI-powered Digital Investigative and Intelligence solutions for the public and private sectors, today...","Cellebrite (Nasdaq: CLBT), a global leader in AI-powered Digital Investigative and Intelligence solutions for the public and private sectors, today...",人才市场,1,否,PR Newswire,https://www.prnewswire.com/il/news-releases/cellebrite-names-eldad-chai-chief-product-and-technology-officer-302959846.html,,2026-12-09
+68816,"15:30 ISTCato Networks Introduces AI Gateway to Unite AI Operations and AI SecurityCato Networks, the converged network and security cloud for the AI era, today announced Cato AI Gateway, a single platform to control and secure AI...","Cato Networks, the converged network and security cloud for the AI era, today announced Cato AI Gateway, a single platform to control and secure AI...",产品发布,3,是,PR Newswire,https://www.prnewswire.com/il/news-releases/cato-networks-introduces-ai-gateway-to-unite-ai-operations-and-ai-security-302955905.html,,2026-12-09
+68817,Kling AI: Next-Generation AI Creative Studio,"Kling AI Home
+首页
+生成
+画布
+资产
+推荐
+关注
+活动
+发布作品",产品发布,2,否,快手可灵,https://kling.kuaishou.com/,,2026-12-09
+68818,Reports and research papers,"How to apply effective governance to harness the benefits of A.I. and mitigate its risks
+Critical minerals have become central to economic security as they are essential to energy and digital transiti",政策监管,2,否,GPAI/OECD,https://www.oecd.org/en/publications/reports.html?orderBy=mostRelevant&page=0,,2026-12-09
+68819,Policy papers and briefs,"How to apply effective governance to harness the benefits of A.I. and mitigate its risks
+Critical minerals have become central to economic security as they are essential to energy and digital transiti",政策监管,2,否,GPAI/OECD,https://www.oecd.org/en/publications/briefs.html?orderBy=mostRelevant&page=0,,2026-12-09
+68820,Reports,"Reports
+Showing 1-20 of 729 Publications
+- 
+            [Energy, Economics & Security](https://www.cnas.org/research/energy-economics-and-security)
+[A Sectoral Agreement on Semiconductors](https://www",政策监管,2,否,CNAS,https://www.cnas.org/reports/,,2026-12-09
+68821,Press Landing Page,"Press
+Showing 1-20 of 9316 Items
+- 
+            [Technology & National Security](https://www.cnas.org/research/technology-and-national-security)
+[The Pentagon’s Nvidia Chip Problem](https://www.cnas.o",芯片与算力,2,否,CNAS,https://www.cnas.org/press,,2026-12-09
