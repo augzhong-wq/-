@@ -1,0 +1,1967 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>人工智能动态简报 - 周报 2026年第50周</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: "SimSun", "宋体", "Microsoft YaHei", serif;
+            background: #f5f5f5; color: #333; line-height: 1.8;
+        }
+        .container {
+            max-width: 800px; margin: 20px auto; background: #fff;
+            padding: 40px 50px; box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        .header-line { border-top: 3px solid #003366; margin-bottom: 30px; }
+        .report-title {
+            text-align: center; color: #003366; font-size: 26px;
+            font-weight: bold; letter-spacing: 3px; margin-bottom: 5px;
+        }
+        .report-subtitle {
+            text-align: center; color: #666; font-size: 13px;
+            margin-bottom: 15px;
+        }
+        .report-meta {
+            text-align: center; color: #555; font-size: 14px;
+            margin-bottom: 20px; padding-bottom: 15px;
+            border-bottom: 1px solid #ddd;
+        }
+        .overview-section {
+            background: #f0f4f8; border-left: 4px solid #003366;
+            padding: 15px 20px; margin: 20px 0;
+        }
+        .overview-title {
+            color: #003366; font-size: 16px; font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .overview-text { font-size: 14px; line-height: 1.8; }
+        .section-divider {
+            border-top: 2px solid #003366; margin: 25px 0 20px;
+        }
+        .category-title {
+            color: #003366; font-size: 18px; font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .category-divider {
+            border-top: 1px solid #ccc; margin-bottom: 15px;
+        }
+        .article-item {
+            margin-bottom: 15px; padding-bottom: 12px;
+            border-bottom: 1px dotted #e0e0e0;
+        }
+        .article-item:last-child { border-bottom: none; }
+        .importance { color: #DAA520; font-size: 13px; margin-right: 5px; }
+        .article-title {
+            font-weight: bold; color: #003366; font-size: 15px;
+        }
+        .article-summary {
+            font-size: 14px; color: #444; line-height: 1.7;
+            margin: 5px 0; text-indent: 2em;
+        }
+        .article-meta { font-size: 12px; color: #999; }
+        .footer-section {
+            border-top: 2px solid #003366; margin-top: 30px;
+            padding-top: 15px;
+        }
+        .footer-text { font-size: 13px; color: #666; }
+        @media (max-width: 600px) {
+            .container { padding: 20px 15px; margin: 10px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header-line"></div>
+        <h1 class="report-title">人工智能动态简报 · 周报</h1>
+        <p class="report-subtitle">AI WEEKLY INTELLIGENCE BRIEF</p>
+        <div class="report-meta">
+            2026年第50周 &nbsp;|&nbsp; 2026年12月07日 — 2026年12月13日
+        </div>
+        <div class="overview-section">
+            <div class="overview-title">【本周综述】</div>
+            <p class="overview-text">本周全球人工智能领域呈现以下主要动向。一是基础设施与算力合作深化。英伟达与亚马逊云科技宣布Vera Rubin平台在EC2上正式可用，并与微软拓展加速计算合作至Windows终端，同时其在华盛顿举办技术大会，显示算力厂商正加快向智能体与物理AI场景布局。二是监管标准取得进展。欧盟《人工智能法案》首项协调标准在官方公报发布，标志区域AI合规框架进入实施阶段。三是市场格局持续演变。OpenAI披露ChatGPT周活跃用户超12亿、付费用户逾1亿；谷歌发布Nano Banana 3图像模型并推进Gemini生态，同时部分核心研究人员离职创业，头部企业竞争与人才流动同步加剧。四是产业界对发展路径展开讨论。微软首席执行官纳德拉提出应避免盲目追求最强模型，强调应用导向；英伟达商业模式调整及芯片走私案件亦引发关注。总体看，本周AI领域在算力部署、标准落地与市场扩张方面同步推进，相关动向值得持续跟踪。</p>
+        </div>
+        <div class="section-divider"></div>
+        
+            <div class="category-section">
+                <h2 class="category-title">一、技术突破</h2>
+                <div class="category-divider"></div>
+                
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">Introducing the Third Generation of Apple’s Foundation Models</span>
+                    </div>
+                    <p class="article-summary">Introducing the Third Generation of Apple’s Foundation Models June 8, 2026</p>
+                    <div class="article-meta">来源：Apple</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">SIMA 2</span>
+                    </div>
+                    <p class="article-summary">An agent that plays, reasons, and learns with you in virtual 3D worlds.</p>
+                    <div class="article-meta">来源：Alphabet/Google</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">Z.ai</span>
+                    </div>
+                    <p class="article-summary">你好 我是 ZCode
+GLM模型
+新一代大模型全栈技术体系
+GLM-5.4
+GLM-5.4
+GLM-5.4：我们第一代采用Loop Transformer架构的旗舰模型，智能水平达到2-3T级模型。
+ZCode
+GLM-5.4 官方 Harness，多智能体开发更进一步
+与 GLM-5.4 深度联调，优化推理与工具调用。开箱即用，支持 BYOK，同等额度更高效。
+AutoGLM
+具备自主规划、推</p>
+                    <div class="article-meta">来源：智谱AI官方</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Local and Distributed Large LLM Inference with MLX and RDMA on Mac Studio</span>
+                    </div>
+                    <p class="article-summary">Local and Distributed Large LLM Inference with MLX and RDMA on Mac Studio October 15, 2026</p>
+                    <div class="article-meta">来源：Apple</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">SIMA 2</span>
+                    </div>
+                    <p class="article-summary">An agent that plays, reasons, and learns with you in virtual 3D worlds.</p>
+                    <div class="article-meta">来源：Alphabet/Google</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Anthropic’s bombshell cryptography breakthrough is kind of fine, actually</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：MIT Technology Review</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">英伟达CUDA在GitHub被开源了</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：投资界</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Formally verifying agent-written full-stack web apps with PDD Kit</span>
+                    </div>
+                    <p class="article-summary">AI agents can generate code at a scale that’s hard for humans to review line-by-line. PDD Kit helps ensure the code is doing what the developer intended by creating formal specifications and testing a</p>
+                    <div class="article-meta">来源：Microsoft</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Flint-interactive: A language for creating interactive data visualizations</span>
+                    </div>
+                    <p class="article-summary">Flint-interactive gives AI agents a language for creating interactive visualizations. Click a chart, filter data, highlight related content, and explore beyond the view the author originally chose.</p>
+                    <div class="article-meta">来源：Microsoft</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Introducing Mistral Crash Dynamics.</span>
+                    </div>
+                    <p class="article-summary">Research A physics foundation model from our Forged models family, built for one of engineering's hardest problems.</p>
+                    <div class="article-meta">来源：Mistral AI</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Introducing Mistral Crash Dynamics.</span>
+                    </div>
+                    <p class="article-summary">Research A physics foundation model from our Forged models family, built for one of engineering's hardest problems.</p>
+                    <div class="article-meta">来源：Mistral AI</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：NVIDIA</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">NVIDIA Open Models Invite Researchers to Break Ground Across Fields</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：NVIDIA</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">02 Dec, 2026, 16:30 ISTEmpiric Earth Releases BADAS 3 as Open Weights: A One-Billion-Parameter Safety Model That Outperforms A Model 34 Times Its SizeEmpiric Earth today released BADAS 3, one of its most capable safety and autonomy foundation models, as open weights on Hugging Face. BADAS 3,...</span>
+                    </div>
+                    <p class="article-summary">Empiric Earth today released BADAS 3, one of its most capable safety and autonomy foundation models, as open weights on Hugging Face. BADAS 3,...</p>
+                    <div class="article-meta">来源：PR Newswire</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">“读心术”照进现实：Meta 发布新 AI，扫一下大脑就能还原画面和声音</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：IT之家</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">国产之光！全世界都在抢显存，MiniMax 却找到了便宜 99% 的「平替」</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：APPSO</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">Apple本周其他3条动态</span>
+                    </div>
+                    <p class="article-summary">Local and Distributed Large LL、Introducing the Third Generati、Local and Distributed Large LL等。</p>
+                    <div class="article-meta">来源：Apple</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">Microsoft本周其他8条动态</span>
+                    </div>
+                    <p class="article-summary">Agent Lightning v1.0: A 3,500-、Aurora 1.5: Extending open fou、Agent Lightning v1.0: A 3,500-、Aurora 1.5: Extending open fou、Aurora 1.5: Extending open fou等。</p>
+                    <div class="article-meta">来源：Microsoft</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">Mistral AI本周其他1条动态</span>
+                    </div>
+                    <p class="article-summary">Introducing Mistral Crash Dyna等。</p>
+                    <div class="article-meta">来源：Mistral AI</div>
+                </div>
+            </div>
+            <div class="category-section">
+                <h2 class="category-title">二、产品发布</h2>
+                <div class="category-divider"></div>
+                
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">Introducing the Third Generation of Apple’s Foundation Models</span>
+                    </div>
+                    <p class="article-summary">Introducing the Third Generation of Apple’s Foundation Models June 8, 2026</p>
+                    <div class="article-meta">来源：Apple</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">Introducing the Third Generation of Apple’s Foundation Models</span>
+                    </div>
+                    <p class="article-summary">Introducing the Third Generation of Apple’s Foundation Models June 8, 2026</p>
+                    <div class="article-meta">来源：Apple</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">OpenAI 称 ChatGPT AI 周活用户超 12 亿，付费用户超过 1 亿</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：IT之家</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：APPSO</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">SIMA 2</span>
+                    </div>
+                    <p class="article-summary">An agent that plays, reasons, and learns with you in virtual 3D worlds.</p>
+                    <div class="article-meta">来源：Alphabet/Google</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">SIMA 2</span>
+                    </div>
+                    <p class="article-summary">An agent that plays, reasons, and learns with you in virtual 3D worlds.</p>
+                    <div class="article-meta">来源：Alphabet/Google</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">豆包大模型-火山引擎</span>
+                    </div>
+                    <p class="article-summary">优惠活动
+大模型
+产品
+解决方案
+定价
+更多
+登录
+注册
+豆包大模型-火山引擎
+豆包大模型
+豆包大模型
+豆包大模型
+更强模型
+更低价格
+更易落地
+180
+万亿
+日均 tokens 使用量
+0.15
+元起
+百万输入 tokens
+开启 AI 新体验
+控制台
+官方文档
+最新活动
+活动
+方舟 Agent Plan 上线，超全模态模型
+模型定价
+查看模型定价与计费方式
+最新模型
+热门
+Doubao-See</p>
+                    <div class="article-meta">来源：字节跳动AI</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">豆包大模型-火山引擎</span>
+                    </div>
+                    <p class="article-summary">优惠活动
+大模型
+产品
+解决方案
+定价
+更多
+登录
+注册
+豆包大模型-火山引擎
+豆包大模型
+豆包大模型
+豆包大模型
+更强模型
+更低价格
+更易落地
+180
+万亿
+日均 tokens 使用量
+0.15
+元起
+百万输入 tokens
+开启 AI 新体验
+控制台
+官方文档
+最新活动
+活动
+方舟 Agent Plan 上线，超全模态模型
+模型定价
+查看模型定价与计费方式
+最新模型
+热门
+Doubao-See</p>
+                    <div class="article-meta">来源：字节跳动AI</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">Hacker News</span>
+                    </div>
+                    <p class="article-summary">| 1. |  | [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) ([blog.google](from?site=blog.google)) | 
+|  | 438 points by [ollin](user?id=ollin) [2</p>
+                    <div class="article-meta">来源：Hacker News</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">Google unveils Nano Banana 3 image model supporting transparency and layers</span>
+                    </div>
+                    <p class="article-summary">The new model rolls out across Google’s Gemini ecosystem today.</p>
+                    <div class="article-meta">来源：Ars Technica</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.</span>
+                    </div>
+                    <p class="article-summary">Panos Panay hints at smart glasses and various form factors.</p>
+                    <div class="article-meta">来源：Ars Technica</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">Google’s Gemini Challenges Anthropic and OpenAI, Nuro Targets 2027 Robotaxi Launch</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：The Information</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">谷歌酝酿重塑搜索业务：定位升级“个人知识 AI 管家”，越用越懂你、还能替你办事</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：IT之家</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">早报｜曝苹果明年推机械臂版HomeView/卢伟冰回应小米18定价：做不到4999起/Nano Banana 3发布，生图进入「图层时代」</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：APPSO</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Z.ai</span>
+                    </div>
+                    <p class="article-summary">你好 我是 ZCode
+GLM模型
+新一代大模型全栈技术体系
+GLM-5.4
+GLM-5.4
+GLM-5.4：我们第一代采用Loop Transformer架构的旗舰模型，智能水平达到2-3T级模型。
+ZCode
+GLM-5.4 官方 Harness，多智能体开发更进一步
+与 GLM-5.4 深度联调，优化推理与工具调用。开箱即用，支持 BYOK，同等额度更高效。
+AutoGLM
+具备自主规划、推</p>
+                    <div class="article-meta">来源：智谱AI官方</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Z.ai</span>
+                    </div>
+                    <p class="article-summary">你好 我是 ZCode
+GLM模型
+新一代大模型全栈技术体系
+GLM-5.4
+GLM-5.4
+GLM-5.4：我们第一代采用Loop Transformer架构的旗舰模型，智能水平达到2-3T级模型。
+ZCode
+GLM-5.4 官方 Harness，多智能体开发更进一步
+与 GLM-5.4 深度联调，优化推理与工具调用。开箱即用，支持 BYOK，同等额度更高效。
+AutoGLM
+具备自主规划、推</p>
+                    <div class="article-meta">来源：智谱AI官方</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">AWS builds for more ambitious agents</span>
+                    </div>
+                    <p class="article-summary">At re:Invent, AWS announced Amazon Ergo, AWS Greenlight, and new Bedrock, Graviton5, and Trainium capabilities to help customers run AI agents at scale with the right quality, cost, and control.</p>
+                    <div class="article-meta">来源：Amazon/AWS</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">AWS builds for more ambitious agents</span>
+                    </div>
+                    <p class="article-summary">At re:Invent, AWS announced Amazon Ergo, AWS Greenlight, and new Bedrock, Graviton5, and Trainium capabilities to help customers run AI agents at scale with the right quality, cost, and control.</p>
+                    <div class="article-meta">来源：Amazon/AWS</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Articles</span>
+                    </div>
+                    <p class="article-summary">Articles
+News, announcements, and stories from Anthropic about Claude and the people building with it.
+Featured resource 1 of 5: Zero data retention with Enterprise Frontier Safeguards is now in beta
+</p>
+                    <div class="article-meta">来源：Anthropic</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Articles</span>
+                    </div>
+                    <p class="article-summary">Articles
+News, announcements, and stories from Anthropic about Claude and the people building with it.
+Featured resource 1 of 5: Zero data retention with Enterprise Frontier Safeguards is now in beta
+</p>
+                    <div class="article-meta">来源：Anthropic</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Google’s Nano Banana 3 adds layers to take on pro image editing</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：TechCrunch</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：TechCrunch</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">09:58 ET1HMX introduces Nexus Engine, the first embodiment engine for AI, robotics, and VR1HMX, the leading global provider of human-machine experience solutions, today announced Nexus Engine, the embodiment engine for AI, robotics, and VR....</span>
+                    </div>
+                    <p class="article-summary">1HMX, the leading global provider of human-machine experience solutions, today announced Nexus Engine, the embodiment engine for AI, robotics, and VR....</p>
+                    <div class="article-meta">来源：PR Newswire</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">12:09 ETFlozic Brings Its AI Agent Builder to ChatGPT and Claude, Letting Anyone Build AI Agents and App Automations Just by Describing ThemFlozic, the AI agent and workflow automation platform from Snappy LLC, today announced the launch of Flozic Agent Builder in ChatGPT and Flozic Agent ...</span>
+                    </div>
+                    <p class="article-summary">Flozic, the AI agent and workflow automation platform from Snappy LLC, today announced the launch of Flozic Agent Builder in ChatGPT and Flozic Agent ...</p>
+                    <div class="article-meta">来源：PR Newswire</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Agent Lightning v1.0: A 3,500-Line Lightweight Agentic RL Framework for Training Agents with Real Harnesses</span>
+                    </div>
+                    <p class="article-summary">Training AI agents with reinforcement learning can be challenging because their tools, context, and decision-making are managed by complex frameworks. Agent Lightning connects existing agents to RL tr</p>
+                    <div class="article-meta">来源：Microsoft</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Kling AI: Next-Generation AI Creative Studio</span>
+                    </div>
+                    <p class="article-summary">Kling AI Home
+首页
+生成
+画布
+资产
+推荐
+关注
+活动
+发布作品</p>
+                    <div class="article-meta">来源：快手可灵</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Introducing Mistral Crash Dynamics.</span>
+                    </div>
+                    <p class="article-summary">Research A physics foundation model from our Forged models family, built for one of engineering's hardest problems.</p>
+                    <div class="article-meta">来源：Mistral AI</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">Apple本周其他2条动态</span>
+                    </div>
+                    <p class="article-summary">Introducing the Third Generati、Introducing the Third Generati等。</p>
+                    <div class="article-meta">来源：Apple</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">IT之家本周其他4条动态</span>
+                    </div>
+                    <p class="article-summary">谷歌最强医疗 AI 模型：MedGemma 2 登场，查漏补、谷歌酝酿重塑搜索业务：定位升级“个人知识 AI 管家”，越用、24 小时为你在线打工：Anthropic 开放主动式 AI、24 小时为你在线打工：Anthropic 开放主动式 AI等。</p>
+                    <div class="article-meta">来源：IT之家</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">APPSO本周其他1条动态</span>
+                    </div>
+                    <p class="article-summary">早报｜曝苹果明年推机械臂版HomeView/卢伟冰回应小米1等。</p>
+                    <div class="article-meta">来源：APPSO</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">字节跳动AI本周其他2条动态</span>
+                    </div>
+                    <p class="article-summary">豆包大模型-火山引擎、豆包大模型-火山引擎等。</p>
+                    <div class="article-meta">来源：字节跳动AI</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">Ars Technica本周其他1条动态</span>
+                    </div>
+                    <p class="article-summary">Amazon will release mobile AI 等。</p>
+                    <div class="article-meta">来源：Ars Technica</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">智谱AI官方本周其他3条动态</span>
+                    </div>
+                    <p class="article-summary">Z.ai、Z.ai、Z.ai等。</p>
+                    <div class="article-meta">来源：智谱AI官方</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">Amazon/AWS本周其他2条动态</span>
+                    </div>
+                    <p class="article-summary">AWS builds for more ambitious 、AWS builds for more ambitious 等。</p>
+                    <div class="article-meta">来源：Amazon/AWS</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">TechCrunch本周其他1条动态</span>
+                    </div>
+                    <p class="article-summary">As Google launches its AI agen等。</p>
+                    <div class="article-meta">来源：TechCrunch</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">PR Newswire本周其他5条动态</span>
+                    </div>
+                    <p class="article-summary">15:30 ISTCato Networks Introdu、Dec 08, 2026, 09:58 ET1HMX int、08 Dec, 2026, 15:30 ISTCato Ne、Dec 08, 2026, 09:58 ET1HMX int、Dec 08, 2026, 09:58 ET1HMX int等。</p>
+                    <div class="article-meta">来源：PR Newswire</div>
+                </div>
+            </div>
+            <div class="category-section">
+                <h2 class="category-title">三、企业动态</h2>
+                <div class="category-divider"></div>
+                
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★★</span>
+                        <span class="article-title">NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：NVIDIA</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★★</span>
+                        <span class="article-title">NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：NVIDIA</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">机器之心</span>
+                    </div>
+                    <p class="article-summary">机
+器
+之
+心
+·
+P
+R
+O
+通
+讯
+会
+员
+一份让您从此不再担心错失
+AI
+赛道良机的业内通讯
+会员通讯
+Week 49 · 人手一个专属 Agent ，为何「三个和尚没水喝」？
+本周，英伟达于 GTC 大会发布 Nemotron 4、Nemotron 3.5 Decision 等多款模型；Jeff Dean 所创立的 Discovery Loop 完成 12 亿美元种子轮融资；Anthrop</p>
+                    <div class="article-meta">来源：机器之心</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">机器之心</span>
+                    </div>
+                    <p class="article-summary">机
+器
+之
+心
+·
+P
+R
+O
+通
+讯
+会
+员
+一份让您从此不再担心错失
+AI
+赛道良机的业内通讯
+会员通讯
+Week 49 · 人手一个专属 Agent ，为何「三个和尚没水喝」？
+本周，英伟达于 GTC 大会发布 Nemotron 4、Nemotron 3.5 Decision 等多款模型；Jeff Dean 所创立的 Discovery Loop 完成 12 亿美元种子轮融资；Anthrop</p>
+                    <div class="article-meta">来源：机器之心</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">4 of Google’s Top AI Brains Are Leaving—and Launching Their Own AI Startup</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：Wired</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">OpenAI 称 ChatGPT AI 周活用户超 12 亿，付费用户超过 1 亿</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：IT之家</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">OpenAI 称 ChatGPT AI 周活用户超 12 亿，付费用户超过 1 亿</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：IT之家</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">早报｜黄仁勋年薪降至1美元，英伟达补交财报/三星官宣史上最大收购/甄子丹将担任TGA颁奖嘉宾</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：APPSO</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">早报｜黄仁勋年薪降至1美元，英伟达补交财报/三星官宣史上最大收购/甄子丹将担任TGA颁奖嘉宾</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：APPSO</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">Nadella Backs Startup That Competes With Microsoft’s Own Agent Controls</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：The Information</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">ByteDance CEO Takes Direct Control of AI Division Amid Push to Catch Up With Rivals</span>
+                    </div>
+                    <p class="article-summary">ByteDance CEO Rubo Liang is taking charge of AI development for the company as it tries to catch up to rivals such as Moonshot AI and DeepSeek. Liang is taking over as the head of Seed, the name of By</p>
+                    <div class="article-meta">来源：The Information</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">互联网密码危机，OpenAI和Anthropic都联手合作了</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：投资界</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">OpenAI被困在增长里</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：投资界</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Dec 04, 2026, 02:08 ETTencent Cloud Enterprise Releases Practical Guide to Building Sovereign AI Cloud PlatformsTencent Cloud Enterprise recently released A Practical Guide to Building Sovereign AI Cloud Platforms Featuring Gartner Research, a report that sets...</span>
+                    </div>
+                    <p class="article-summary">Tencent Cloud Enterprise recently released A Practical Guide to Building Sovereign AI Cloud Platforms Featuring Gartner Research, a report that sets...</p>
+                    <div class="article-meta">来源：PR Newswire</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Jun 12, 2026, 13:05 ETRelativity Acquires Gavel to Extend its AI Platform for Legal Data Intelligence into Microsoft Word</span>
+                    </div>
+                    <p class="article-summary">Relativity, a legal data intelligence company, today announced its acquisition of Gavel, an AI-native legal technology company whose solutions are used by thousands of legal professionals to draft,...</p>
+                    <div class="article-meta">来源：PR Newswire</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Articles</span>
+                    </div>
+                    <p class="article-summary">Articles
+News, announcements, and stories from Anthropic about Claude and the people building with it.
+Featured resource 1 of 5: Find and build on artifacts your coworkers share
+Showing 11 of 347 reso</p>
+                    <div class="article-meta">来源：Anthropic</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Articles</span>
+                    </div>
+                    <p class="article-summary">Articles
+News, announcements, and stories from Anthropic about Claude and the people building with it.
+Featured resource 1 of 5: Find and build on artifacts your coworkers share
+Showing 11 of 349 reso</p>
+                    <div class="article-meta">来源：Anthropic</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">NVIDIA本周其他17条动态</span>
+                    </div>
+                    <p class="article-summary">NVIDIA and AWS Bring Vera Rubi、NVIDIA and AWS Bring Vera Rubi、NVIDIA and Microsoft Expand Ac、NVIDIA GTC Washington, D.C.: B、NVIDIA and AWS Bring Vera Rubi等。</p>
+                    <div class="article-meta">来源：NVIDIA</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">机器之心本周其他3条动态</span>
+                    </div>
+                    <p class="article-summary">机器之心、机器之心、机器之心等。</p>
+                    <div class="article-meta">来源：机器之心</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">IT之家本周其他8条动态</span>
+                    </div>
+                    <p class="article-summary">“全民巨额收入”：马斯克升级 AI 愿景，未来人人都能过得比、微软 CEO 纳德拉：盲目追求最强 AI，就像修了铁路却没有、报道称英伟达 AI 商业模式大调整，从卖铲子转向收租金、微软 CEO 纳德拉：盲目追求最强 AI，就像修了铁路却没有、OpenAI 布罗克曼内部发话：公司上市前要“向钱看”等。</p>
+                    <div class="article-meta">来源：IT之家</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">APPSO本周其他1条动态</span>
+                    </div>
+                    <p class="article-summary">英伟达和 OpenAI 联手，想让你的 AI 也能「携号转网等。</p>
+                    <div class="article-meta">来源：APPSO</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">The Information本周其他3条动态</span>
+                    </div>
+                    <p class="article-summary">How Salesforce’s Claude Tax Ba、ByteDance CEO Takes Direct Con、Customers Can Switch Models Ea等。</p>
+                    <div class="article-meta">来源：The Information</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">PR Newswire本周其他5条动态</span>
+                    </div>
+                    <p class="article-summary">Jun 12, 2026, 13:05 ETRelativi、09 Dec, 2026, 09:37 ISTAdvanci、17:38 ETQuest Diagnostics Expa、10 Dec, 2026, 10:00 ISTConverg、10 Dec, 2026, 10:00 ISTConverg等。</p>
+                    <div class="article-meta">来源：PR Newswire</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">Anthropic本周其他1条动态</span>
+                    </div>
+                    <p class="article-summary">Articles等。</p>
+                    <div class="article-meta">来源：Anthropic</div>
+                </div>
+            </div>
+            <div class="category-section">
+                <h2 class="category-title">四、政策监管</h2>
+                <div class="category-divider"></div>
+                
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★★</span>
+                        <span class="article-title">First harmonised standard supporting the AI Act published in the Official Journal</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：EU AI Act</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★★</span>
+                        <span class="article-title">First harmonised standard supporting the AI Act published in the Official Journal</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：EU AI Act</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">EU ban on AI ‘nudification' apps starts to apply</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：欧盟AI Office</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">EU ban on AI ‘nudification' apps starts to apply</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：欧盟AI Office</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">What Does China Think About an AI Slowdown?</span>
+                    </div>
+                    <p class="article-summary">Matt Sheehan,Sophie Zhuang</p>
+                    <div class="article-meta">来源：卡内基国际和平基金会</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">What Does China Think About an AI Slowdown?</span>
+                    </div>
+                    <p class="article-summary">Matt Sheehan,Sophie Zhuang</p>
+                    <div class="article-meta">来源：卡内基国际和平基金会</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">围攻黄仁勋的23位议员，Anthropic 收买了19 个</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：投资界</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">黄仁勋之后是马斯克，美国科技巨头正在排队「过堂」</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：投资界</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">Search News</span>
+                    </div>
+                    <p class="article-summary">[NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment](/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks)
+  NIST has re</p>
+                    <div class="article-meta">来源：NIST</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：Wired</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">Congress Moves to Cut Off Chinese Access to U.S.-Based AI Compute</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：The Information</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：Wired</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Why SpaceX and Tesla Called Off Merger Talks, Inside the White House AI Policy Vacuum</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：The Information</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Solomon Outlines Canada's $2.7B AI Strategy</span>
+                    </div>
+                    <p class="article-summary">Wise Voter- Nov 26, 2026</p>
+                    <div class="article-meta">来源：Amii</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Solomon Outlines Canada's $2.7B AI Strategy</span>
+                    </div>
+                    <p class="article-summary">Wise Voter- Nov 26, 2026</p>
+                    <div class="article-meta">来源：Amii</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Press Landing Page</span>
+                    </div>
+                    <p class="article-summary">Press
+Showing 1-20 of 9315 Items
+- 
+            [Energy, Economics & Security](https://www.cnas.org/research/energy-economics-and-security)
+[Jensen Huang Had a Brutal Hearing. It May Only Be the Begin</p>
+                    <div class="article-meta">来源：CNAS</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">13:29 ETITI Outlines New Federal Frontier AI Safety FrameworkAs the 120th Congress comes in with AI at the top of its agenda, the technology industry is proposing a unified regulatory approach to frontier AI...</span>
+                    </div>
+                    <p class="article-summary">As the 120th Congress comes in with AI at the top of its agenda, the technology industry is proposing a unified regulatory approach to frontier AI...</p>
+                    <div class="article-meta">来源：PR Newswire</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">CHIPS FOR AMERICA</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：CHIPS.gov</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">NYT lawsuit says Musk designed Grok to steal breaking news, reconstruct stories</span>
+                    </div>
+                    <p class="article-summary">NYT wants all Grok models trained on its articles destroyed.</p>
+                    <div class="article-meta">来源：Ars Technica</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">New York Times sues SpaceX to stop Grok from stealing news in real time</span>
+                    </div>
+                    <p class="article-summary">NYT wants all Grok models trained on its articles destroyed.</p>
+                    <div class="article-meta">来源：Ars Technica</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">AI has created an invisible governance crisis</span>
+                    </div>
+                    <p class="article-summary">Renée Cummings, 																				Josie Stewart December 9, 2026</p>
+                    <div class="article-meta">来源：布鲁金斯学会</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Search News</span>
+                    </div>
+                    <p class="article-summary">[NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment](/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks)
+  NIST has re</p>
+                    <div class="article-meta">来源：美国AI安全研究所</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Search News</span>
+                    </div>
+                    <p class="article-summary">[NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment](/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks)
+  NIST has re</p>
+                    <div class="article-meta">来源：美国AI安全研究所</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Policy papers and briefs</span>
+                    </div>
+                    <p class="article-summary">How to apply effective governance to harness the benefits of A.I. and mitigate its risks
+Critical minerals have become central to economic security as they are essential to energy and digital transiti</p>
+                    <div class="article-meta">来源：GPAI/OECD</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Sex, drugs, and security clearances: The trouble with nationalizing AI</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：TechCrunch</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">EU AI Act本周其他6条动态</span>
+                    </div>
+                    <p class="article-summary">First harmonised standard supp、First harmonised standard supp、EU Action Plan on Cybersecurit、Factsheet - Action Plan on Cyb、EU Action Plan on Cybersecurit等。</p>
+                    <div class="article-meta">来源：EU AI Act</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">欧盟AI Office本周其他5条动态</span>
+                    </div>
+                    <p class="article-summary">EU ban on AI ‘nudification' ap、EU ban on AI ‘nudification' ap、EU ban on AI ‘nudification' ap、EU ban on AI ‘nudification' ap、Commission launches challenge 等。</p>
+                    <div class="article-meta">来源：欧盟AI Office</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">卡内基国际和平基金会本周其他8条动态</span>
+                    </div>
+                    <p class="article-summary">What Does China Think About an、China and the United States Ar、The Compute Coalition: How to 、China and the United States Ar、What Does China Think About an等。</p>
+                    <div class="article-meta">来源：卡内基国际和平基金会</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">投资界本周其他1条动态</span>
+                    </div>
+                    <p class="article-summary">《山东省具身智能产业科技创新行动计划（2026—2028年）等。</p>
+                    <div class="article-meta">来源：投资界</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">The Information本周其他2条动态</span>
+                    </div>
+                    <p class="article-summary">White House Moves to Fill ‘Voi、The Nvidia Investigations: A C等。</p>
+                    <div class="article-meta">来源：The Information</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">Amii本周其他4条动态</span>
+                    </div>
+                    <p class="article-summary">Solomon Outlines Canada's $2.7、Solomon Outlines Canada's $2.7、Solomon Outlines Canada's $2.7、Solomon Outlines Canada's $2.7等。</p>
+                    <div class="article-meta">来源：Amii</div>
+                </div>
+            </div>
+            <div class="category-section">
+                <h2 class="category-title">五、投融资</h2>
+                <div class="category-divider"></div>
+                
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：TechCrunch</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：TechCrunch</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">OpenAI 布罗克曼内部发话：公司上市前要“向钱看”</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：IT之家</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">下半年，AI估值回调了</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：投资界</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Star Brain Surgeon Takes on Musk’s Neuralink With Andreessen Horowitz Money</span>
+                    </div>
+                    <p class="article-summary">In the world of brain surgery, Eddie Chang is a rock star: He has his own lab at the University of California, San Francisco, where he has pioneered cutting edge research on epilepsy, and he still ope</p>
+                    <div class="article-meta">来源：The Information</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Blackstone and Coatue Passed on Lambda Investment, Highlighting Wider Neocloud Woes</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：The Information</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">TechCrunch本周其他2条动态</span>
+                    </div>
+                    <p class="article-summary">AI fintech Rogo hits $3.75B va、AI fintech Rogo hits $3.75B va等。</p>
+                    <div class="article-meta">来源：TechCrunch</div>
+                </div>
+            </div>
+            <div class="category-section">
+                <h2 class="category-title">六、研究前沿</h2>
+                <div class="category-divider"></div>
+                
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">SIMA 2</span>
+                    </div>
+                    <p class="article-summary">An agent that plays, reasons, and learns with you in virtual 3D worlds.</p>
+                    <div class="article-meta">来源：Alphabet/Google</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">SIMA 2</span>
+                    </div>
+                    <p class="article-summary">An agent that plays, reasons, and learns with you in virtual 3D worlds.</p>
+                    <div class="article-meta">来源：Alphabet/Google</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">Computer‑Using World Model</span>
+                    </div>
+                    <p class="article-summary">Yiming Guan, Rui Yu, John Zhang, Lu Wang, Chaoyun Zhang, Liqun Li, Bo Qiao, Si Qin, He Huang, Fangkai Yang, Pu Zhao, Lukas Wutschitz, Samuel Kessler, Huseyin A. Inan, Robert Sim, Saravan Rajmohan,Qing</p>
+                    <div class="article-meta">来源：Microsoft</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">When Does Interaction Help? Representational Tradeoffs in Value-Based Imitation Learning</span>
+                    </div>
+                    <p class="article-summary">Luca Viano, Antoine Moulin, Audrey Huang, Volkan Cevher, Philip Amortila,Dylan Foster 2026 NeurIPS| December 2026</p>
+                    <div class="article-meta">来源：Microsoft</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Introducing Mistral Crash Dynamics.</span>
+                    </div>
+                    <p class="article-summary">Research A physics foundation model from our Forged models family, built for one of engineering's hardest problems.</p>
+                    <div class="article-meta">来源：Mistral AI</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Introducing Mistral Crash Dynamics.</span>
+                    </div>
+                    <p class="article-summary">Research A physics foundation model from our Forged models family, built for one of engineering's hardest problems.</p>
+                    <div class="article-meta">来源：Mistral AI</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Announcing the 2026 Sejnowski-Hinton Prize</span>
+                    </div>
+                    <p class="article-summary">Communication Chairs 20262026 Conference The NeurIPS organizing committee is pleased to announce the winner of the 2026 Sejnowski-Hinton Prize: Kirkpatrick J, Pascanu R, Rabinowitz N, Veness J, Desjar</p>
+                    <div class="article-meta">来源：NeurIPS</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">New AI model learns to replay – and predict – protein evolution</span>
+                    </div>
+                    <p class="article-summary">December 7, 2026 In a new paper in Nature, a research team led by Innovative Genomics Institute (IGI) investigator Yun Song (EECS) at UC Berkeley, with first authors Antoine Koehl and Sebastian Prillo</p>
+                    <div class="article-meta">来源：Berkeley BAIR</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">查看量破 820 万：专家官宣靠 Claude AI 连续攻克 ABC 猜想等重磅数学难题</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：IT之家</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Anthropic 数学家借助 Claude 攻克黎曼猜想，百万美元奖金该给谁成难题</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：IT之家</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">A landmark report forecast AI doom by 2030. We checked if it’s on track</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：MIT Technology Review</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">Alphabet/Google本周其他5条动态</span>
+                    </div>
+                    <p class="article-summary">Projects – Google Research、Projects – Google Research、Projects – Google Research、Projects – Google Research、Publications – Google Research等。</p>
+                    <div class="article-meta">来源：Alphabet/Google</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">Microsoft本周其他11条动态</span>
+                    </div>
+                    <p class="article-summary">Introducing Quine: An AI resea、When Does Interaction Help? Re、When Does Interaction Help? Re、Introducing Quine: An AI resea、When Does Interaction Help? Re等。</p>
+                    <div class="article-meta">来源：Microsoft</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">IT之家本周其他2条动态</span>
+                    </div>
+                    <p class="article-summary">查看量破 820 万：专家官宣靠 Claude AI 连续攻、“读心术”照进现实：Meta 发布新 AI，扫一下大脑就能还等。</p>
+                    <div class="article-meta">来源：IT之家</div>
+                </div>
+            </div>
+            <div class="category-section">
+                <h2 class="category-title">七、行业应用</h2>
+                <div class="category-divider"></div>
+                
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★★</span>
+                        <span class="article-title">“全民巨额收入”：马斯克升级 AI 愿景，未来人人都能过得比现在亿万富翁还好</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：IT之家</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">“我没写一行代码”：微软纳德拉亲测 AI 开发，成功打造“梦想 Win11 待办应用”</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：IT之家</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">European cities set out ambitions for autonomous mobility under ADACities</span>
+                    </div>
+                    <p class="article-summary">The Commission has received 39 expressions of interest from city-led partnerships seeking to bring autonomous passenger services into everyday urban transport.</p>
+                    <div class="article-meta">来源：EU AI Act</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">人类已经不是 AI 最大的用户：3130万亿Token智能体接管八成 ，国产模型成最大赢家</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：APPSO</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Here’s how AI is hijacking the drug industry from the inside</span>
+                    </div>
+                    <p class="article-summary">Pfizer says AI is already affecting "every" part of the drug development process.</p>
+                    <div class="article-meta">来源：MIT Technology Review</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：NVIDIA</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：NVIDIA</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">From synthetic enterprise data evaluations to real Microsoft Copilot AI confidence</span>
+                    </div>
+                    <p class="article-summary">Evaluating Microsoft Copilot at enterprise scale requires test data that captures the full complexity of real organizations, yet real enterprise data contains sensitive information that cannot be used</p>
+                    <div class="article-meta">来源：Microsoft</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Forecasting space weather risks on power grids</span>
+                    </div>
+                    <p class="article-summary">Extreme space-weather events can damage power systems on Earth and degrade GPS accuracy and satellite operations. A new machine learning system can predict where damage is likely to occur 30-60 minute</p>
+                    <div class="article-meta">来源：Microsoft</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">03 Dec, 2026, 20:08 ISTEY survey: Organizations with connected AI agent controls more likely to report greater savings and to reinvest in growthThe EY organization today released findings from the first Trust in Agentic AI survey. Organizations with an agentic chain of control are more likely ...</span>
+                    </div>
+                    <p class="article-summary">The EY organization today released findings from the first Trust in Agentic AI survey. Organizations with an agentic chain of control are more likely ...</p>
+                    <div class="article-meta">来源：PR Newswire</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">15:15 ET$85 billion in Black Friday-Cyber Monday sales show that value seeking has gone mainstream this holiday season--Bain & CompanyConsumers are increasingly prioritizing holiday shopping deals and events, leveraging new tools like AI agents to alert them to the best prices,...</span>
+                    </div>
+                    <p class="article-summary">Consumers are increasingly prioritizing holiday shopping deals and events, leveraging new tools like AI agents to alert them to the best prices,...</p>
+                    <div class="article-meta">来源：PR Newswire</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">JPMorgan in Talks With AI Firms to Integrate Card Payments by Personal Agents</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：The Information</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">智能车参考 – 量子位</span>
+                    </div>
+                    <p class="article-summary">扫码关注量子位
+全系标配3颗激光雷达+英伟达Thor
+魏牌迈向全动力布局
+李斌：蔚来在国内还有翻倍空间
+“造车不是主要瓶颈了”
+李斌坦言：不做AI变革可能活不下去
+余承东重新明确分工
+信息少传80%，准确率反而提高
+老黄出轨认错、再曝婚外恋
+最早量产的亲自泼冷水
+两位CTO，关起门来吵架
+Momenta世界模型上车
+理想今年最后一场发布会，自研电池芯片全部上车
+斯坦福伯克利宗师组团，贝索斯红杉抢着</p>
+                    <div class="article-meta">来源：量子位</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">IT之家本周其他3条动态</span>
+                    </div>
+                    <p class="article-summary">“我没写一行代码”：微软纳德拉亲测 AI 开发，成功打造“梦、“我没写一行代码”：微软纳德拉亲测 AI 开发，成功打造“梦、“我没写一行代码”：微软纳德拉亲测 AI 开发，成功打造“梦等。</p>
+                    <div class="article-meta">来源：IT之家</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">Microsoft本周其他5条动态</span>
+                    </div>
+                    <p class="article-summary">From synthetic enterprise data、Forecasting space weather risk、From synthetic enterprise data、Forecasting space weather risk、Forecasting space weather risk等。</p>
+                    <div class="article-meta">来源：Microsoft</div>
+                </div>
+            </div>
+            <div class="category-section">
+                <h2 class="category-title">八、人才市场</h2>
+                <div class="category-divider"></div>
+                
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">4 of Google’s Top AI Brains Are Leaving—and Launching Their Own AI Startup</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：Wired</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">4 of Google’s Top AI Brains Are Leaving—and Launching Their Own AI Startup</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：Wired</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">盖茨：AI 抢饭碗不是危言耸听，部分岗位恐将永久消失</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：IT之家</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">盖茨：AI 抢饭碗不是危言耸听，部分岗位恐将永久消失</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：IT之家</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">替黄仁勋上了 11 天班，她拿走 2000 万美元股票奖励……</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：APPSO</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">替黄仁勋上了 11 天班，她拿走 2000 万美元股票奖励……</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：APPSO</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">19:12 ETSJSU and GovAI Coalition Launch First-of-Its Kind Civic AI Program and CredentialSan José State University is continuing to lead the way in responsible public-sector AI education with the launch this fall of the Civic AI...</span>
+                    </div>
+                    <p class="article-summary">San José State University is continuing to lead the way in responsible public-sector AI education with the launch this fall of the Civic AI...</p>
+                    <div class="article-meta">来源：PR Newswire</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">Wired本周其他3条动态</span>
+                    </div>
+                    <p class="article-summary">4 of Google’s Top AI Brains Ar、4 of Google’s Top AI Brains Ar、4 of Google’s Top AI Brains Ar等。</p>
+                    <div class="article-meta">来源：Wired</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">IT之家本周其他2条动态</span>
+                    </div>
+                    <p class="article-summary">盖茨：AI 抢饭碗不是危言耸听，部分岗位恐将永久消失、盖茨：AI 抢饭碗不是危言耸听，部分岗位恐将永久消失等。</p>
+                    <div class="article-meta">来源：IT之家</div>
+                </div>
+            </div>
+            <div class="category-section">
+                <h2 class="category-title">九、安全伦理</h2>
+                <div class="category-divider"></div>
+                
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">全球首富马斯克：未来 AI 可能比人聪明，但人类依然不可替代</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：IT之家</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">全球首富马斯克：未来 AI 可能比人聪明，但人类依然不可替代</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：IT之家</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">OpenAI’s chief scientist: “We must establish a stopping point”</span>
+                    </div>
+                    <p class="article-summary">A conversation with Jakub Pachocki about his big new idea for enforcing an AI slow down between rival labs—and why he thinks setting limits is so urgent.</p>
+                    <div class="article-meta">来源：MIT Technology Review</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">OpenAI’s chief scientist: “We must establish a stopping point”</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：MIT Technology Review</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：APPSO</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">OpenAI首席科学家罕见预警，AI预训练大爆发在即，人类必须设立停止点</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：投资界</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">Microsoft president says AI models converse using “language” humans don’t understand</span>
+                    </div>
+                    <p class="article-summary">Executive floats pre-release testing or halting of models “deemed too dangerous.”</p>
+                    <div class="article-meta">来源：Ars Technica</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Securing AI Agents with Information-Flow Control</span>
+                    </div>
+                    <p class="article-summary">Manuel Costa,Boris Köpf,Aashish Kolluri,Andrew Paverd,Mark Russinovich,Ahmed Salem,Shruti Tople, Lukas Wutschitz, Santiago Zanella-Béguelin Neural Information Processing Systems (NeurIPS)| December 20</p>
+                    <div class="article-meta">来源：Microsoft</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Forgotten, or just hidden? Stress testing how AI models unlearn</span>
+                    </div>
+                    <p class="article-summary">When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different pictu</p>
+                    <div class="article-meta">来源：Microsoft</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Dec 03, 2026, 14:01 ETIBM CEO Urges Immediate Action on Post-Quantum Security, Points to Technology and Expertise Available TodayIBM (NYSE: IBM) strongly supports the NSA's directive to accelerate the transition to post-quantum cryptography. We already know that AI is helping...</span>
+                    </div>
+                    <p class="article-summary">IBM (NYSE: IBM) strongly supports the NSA's directive to accelerate the transition to post-quantum cryptography. We already know that AI is helping...</p>
+                    <div class="article-meta">来源：PR Newswire</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">03 Dec, 2026, 20:08 ISTEY survey: Organizations with connected AI agent controls more likely to report greater savings and to reinvest in growthThe EY organization today released findings from the first Trust in Agentic AI survey. Organizations with an agentic chain of control are more likely ...</span>
+                    </div>
+                    <p class="article-summary">The EY organization today released findings from the first Trust in Agentic AI survey. Organizations with an agentic chain of control are more likely ...</p>
+                    <div class="article-meta">来源：PR Newswire</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：TechCrunch</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Secret AI Discoveries Prompt Cryptographers to Sound the Alarm</span>
+                    </div>
+                    <p class="article-summary">No big threat has yet been disclosed, but the NSA hints at one</p>
+                    <div class="article-meta">来源：IEEE Spectrum</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Secret AI Discoveries Prompt Cryptographers to Sound the Alarm</span>
+                    </div>
+                    <p class="article-summary">No big threat has yet been disclosed, but the NSA hints at one</p>
+                    <div class="article-meta">来源：IEEE Spectrum</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">A report evaluates manipulation risks by AI models</span>
+                    </div>
+                    <p class="article-summary">A new report identifies and evaluates manipulation risks stemming from AI models.</p>
+                    <div class="article-meta">来源：EU AI Act</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">A report evaluates manipulation risks by AI models</span>
+                    </div>
+                    <p class="article-summary">A new report identifies and evaluates manipulation risks stemming from AI models.</p>
+                    <div class="article-meta">来源：EU AI Act</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Amazon Diverges From OpenAI, Anthropic on Taming Rogue Agents</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：The Information</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Open-Source AI Is Quickly Gaining Ground. Safety Efforts Are Far Behind</span>
+                    </div>
+                    <p class="article-summary">U.S. businesses are increasingly turning to open-source AI. But the companies developing such models don’t know how to prevent hackers and other adversaries from using them in cyberattacks or other da</p>
+                    <div class="article-meta">来源：The Information</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Strict liability and mandatory insurance for AI developers could improve AI safety</span>
+                    </div>
+                    <p class="article-summary">David Beier, 																				Mark MacCarthy December 9, 2026</p>
+                    <div class="article-meta">来源：布鲁金斯学会</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">IT之家本周其他12条动态</span>
+                    </div>
+                    <p class="article-summary">马斯克：比特币暂时安全，距离被 AI 破解还很远、全球首富马斯克：未来 AI 可能比人聪明，但人类依然不可替代、微软史密斯示警：下一代 AI 模型正滑向人类无法控制的深渊、马斯克：比特币暂时安全，距离被 AI 破解还很远、全球首富马斯克：未来 AI 可能比人聪明，但人类依然不可替代等。</p>
+                    <div class="article-meta">来源：IT之家</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">MIT Technology Review本周其他2条动态</span>
+                    </div>
+                    <p class="article-summary">OpenAI’s chief scientist: “We 、AI’s cryptography scare expose等。</p>
+                    <div class="article-meta">来源：MIT Technology Review</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">Microsoft本周其他15条动态</span>
+                    </div>
+                    <p class="article-summary">Lazare, veni foras: Reprogramm、Securing AI Agents with Inform、Forgotten, or just hidden? Str、Lazare, veni foras: Reprogramm、Securing AI Agents with Inform等。</p>
+                    <div class="article-meta">来源：Microsoft</div>
+                </div>
+            </div>
+            <div class="category-section">
+                <h2 class="category-title">十、芯片与算力</h2>
+                <div class="category-divider"></div>
+                
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★★</span>
+                        <span class="article-title">Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China</span>
+                    </div>
+                    <p class="article-summary">First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.</p>
+                    <div class="article-meta">来源：Ars Technica</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China</span>
+                    </div>
+                    <p class="article-summary">First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.</p>
+                    <div class="article-meta">来源：Ars Technica</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">Executive Vice-President Virkkunen presents Chips Act 2.0 at high-level roundtable on semiconductors</span>
+                    </div>
+                    <p class="article-summary">Executive Vice-President Henna Virkkunen presented the Chips Act 2.0 proposal to industry at an event focused on the future of Europe’s semiconductor ecosystem.</p>
+                    <div class="article-meta">来源：欧盟AI Office</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">Executive Vice-President Virkkunen presents Chips Act 2.0 at high-level roundtable on semiconductors</span>
+                    </div>
+                    <p class="article-summary">Executive Vice-President Henna Virkkunen presented the Chips Act 2.0 proposal to industry at an event focused on the future of Europe’s semiconductor ecosystem.</p>
+                    <div class="article-meta">来源：欧盟AI Office</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">谷歌拟斥资 170 亿美元在佐治亚州新建数据中心园区，加码 AI 算力基建</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：IT之家</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">谷歌拟斥资 170 亿美元在佐治亚州新建数据中心园区，加码 AI 算力基建</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：IT之家</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">GPU只租不卖，黄仁勋爆改向Neocloud供货模式</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：投资界</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★★</span>
+                        <span class="article-title">Broadcom’s Revenue Nearly Doubles & Congress Moves to Cut Off China’s Access to U.S. AI Compute</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：The Information</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Nvidia Shift to Renting Out Chips Could Ease Neoclouds’ Credit Crisis</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：The Information</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Chips Joint Undertaking - Work Programme for 2027</span>
+                    </div>
+                    <p class="article-summary">The Chips Joint Undertaking’s 2027 Work Programme will support research and innovation across the semiconductor and electronic components and systems (ECS) value chain.</p>
+                    <div class="article-meta">来源：EU AI Act</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Accelerator & HBM Model</span>
+                    </div>
+                    <p class="article-summary">AI InfrastructureDemand & installed base Bottoms-up demand forecast for AI accelerators and high-bandwidth memory across Nvidia, AMD, Google, AWS, Meta, Microsoft, Intel, and every major Chinese hyper</p>
+                    <div class="article-meta">来源：SemiAnalysis</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Accelerator & HBM Model</span>
+                    </div>
+                    <p class="article-summary">AI InfrastructureDemand & installed base Bottoms-up demand forecast for AI accelerators and high-bandwidth memory across Nvidia, AMD, Google, AWS, Meta, Microsoft, Intel, and every major Chinese hyper</p>
+                    <div class="article-meta">来源：SemiAnalysis</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Brazil Bets on Building Its Own AI Capabilities</span>
+                    </div>
+                    <p class="article-summary">Two new projects seek to boost the country’s supercomputing capacity</p>
+                    <div class="article-meta">来源：IEEE Spectrum</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Malaysia Builds More Chips and Data Centers, Climbing Value Chain</span>
+                    </div>
+                    <p class="article-summary">The ambitious nation walks a fine line between tech giants</p>
+                    <div class="article-meta">来源：IEEE Spectrum</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：NVIDIA</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：TechCrunch</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Nvidia keeps finding out about chip diversion from journalists</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：TechCrunch</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">CHIPS FOR AMERICA</span>
+                    </div>
+                    <p class="article-summary"></p>
+                    <div class="article-meta">来源：CHIPS.gov</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">机器之心</span>
+                    </div>
+                    <p class="article-summary">机
+器
+之
+心
+·
+P
+R
+O
+通
+讯
+会
+员
+一份让您从此不再担心错失
+AI
+赛道良机的业内通讯
+会员通讯
+Week 50 · 英伟达断供后，国产算力迎来「爆发前夜」了吗？
+本周，OpenAI、英伟达、微软和 Notion 联合发起上下文互操作倡议；阿里视频生成模型 HappyWan 引热议。
+订阅会员畅读
+专题解读
+461
+英伟达断供后，国产算力迎来「爆发前夜」了吗？？
+人手一个专属 Agen</p>
+                    <div class="article-meta">来源：机器之心</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">The Compute Coalition: How to Build the Future of AI in the Free World</span>
+                    </div>
+                    <p class="article-summary">Alasdair Phillips-Robins,Teddy Tawil,Sam Winter-Levy</p>
+                    <div class="article-meta">来源：卡内基国际和平基金会</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★★</span>
+                        <span class="article-title">Home, abroad, undersea, or orbit? Building the next generation of frontier AI data centers</span>
+                    </div>
+                    <p class="article-summary">Valerie Wirtschafter, 																				Andrea Henle December 10, 2026</p>
+                    <div class="article-meta">来源：布鲁金斯学会</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">Ars Technica本周其他2条动态</span>
+                    </div>
+                    <p class="article-summary">Car prices to tick up as AI da、Car prices to tick up as AI da等。</p>
+                    <div class="article-meta">来源：Ars Technica</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">欧盟AI Office本周其他4条动态</span>
+                    </div>
+                    <p class="article-summary">Executive Vice-President Virkk、Executive Vice-President Virkk、Executive Vice-President Virkk、Executive Vice-President Virkk等。</p>
+                    <div class="article-meta">来源：欧盟AI Office</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">IT之家本周其他4条动态</span>
+                    </div>
+                    <p class="article-summary">不再只靠英伟达？5 家顶尖 AI 巨头携手博通秘密研发定制芯、不再只靠英伟达？5 家顶尖 AI 巨头携手博通秘密研发定制芯、目标本地运行 1000 亿参数模型，高通正为手机 / 平板酝、排放超标 19 倍：马斯克 AI 数据中心被爆严重污染环境，等。</p>
+                    <div class="article-meta">来源：IT之家</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">The Information本周其他3条动态</span>
+                    </div>
+                    <p class="article-summary">What Nvidia’s Big Shift Means、Inside Nvidia’s Pivot to Renti、What Broadcom’s Fast-Growing A等。</p>
+                    <div class="article-meta">来源：The Information</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">SemiAnalysis本周其他3条动态</span>
+                    </div>
+                    <p class="article-summary">Accelerator & HBM Model、Accelerator & HBM Model、Accelerator & HBM Model等。</p>
+                    <div class="article-meta">来源：SemiAnalysis</div>
+                </div>
+                <div class="article-item">
+                    <div class="article-header">
+                        <span class="importance">★★</span>
+                        <span class="article-title">IEEE Spectrum本周其他3条动态</span>
+                    </div>
+                    <p class="article-summary">Brazil Bets on Building Its Ow、Malaysia Builds More Chips and、New Data Center Demos an Energ等。</p>
+                    <div class="article-meta">来源：IEEE Spectrum</div>
+                </div>
+            </div>
+        <div class="footer-section">
+            <p class="footer-text">
+                本周共汇集340条动态。
+            </p>
+        </div>
+    </div>
+</body>
+</html>
